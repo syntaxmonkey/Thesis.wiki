@@ -8,12 +8,17 @@ Currently we have the following workflow functioning.
 Issue
 1. There is a problem in our workflow.  The facet indices do not seem to be maintain by BFF.  Need to figure out if this problem is caused by our workflow or by BFF transformation.
 
-Test:  Tried to start with original generated Mesh.  Apply BFF a second time to produce second flattened mesh.  Drew lines on the original Mesh and on the Flattened Mesh.
+Test 1:  Tried to start with original generated Mesh.  Apply BFF a second time to produce second flattened mesh.  Drew lines on the original Mesh and on the Flattened Mesh.
 Results:  The second instance of the flattened mesh is identical to the first flattened mesh.
 Order of operations: 1. Generated Poisson distribution mesh, 2. BFF flatten the mesh, 3. Draw vertical lines on flattened mesh and transfer them to original Poisson distribution mesh, 4. BFF flatten the mesh a second time, 5. Transfer the lines from the Poisson distribution mesh to the second flattened mesh.  The lines on the flattened meshes were both vertical.  This implies that BFF does maintain some order of indices.
 
-Test2: Double check how the workflow writes the Poisson distribution mesh to file and how we parse the flattened mesh file.
-i. Verified number of faces are the same before and after BFF.
+Test 2: Double check how the workflow writes the Poisson distribution mesh to file and how we parse the flattened mesh file.
+i. Verify number of faces are the same before and after BFF.  Verified.
+Verifying the number of faces doesn't verify the order of the faces.
+
+Test 3: Colour code the mesh facets.
+
+Test 4: Create vertical lines on the Generated Poisson mesh and then transfer the lines to the flattened mesh.
 
 
 
