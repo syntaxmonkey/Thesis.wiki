@@ -1,4 +1,4 @@
-# Mesh Index investigation
+# 2020-06-28: Mesh Index investigation
 
 Currently we have the following workflow functioning.
 1. Generate Mesh in Python based on Poisson disc distribution.
