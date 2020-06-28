@@ -35,8 +35,4 @@ We had suspicions that the jaggedness is caused by the BFF transformation changi
 
 
 TODO:
-1. Generate the Mesh with coloured facets.  The colour will be based on the index of the facet.  Hopefully this will allow us to determine when the indices lose their ordering.  Create validation procedures to confirm index.
-
-
-
-2. Vary the density map of Poisson disc generated Mesh.
+1. Vary the density map of Poisson disc generated Mesh.
