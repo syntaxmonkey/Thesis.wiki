@@ -19,6 +19,9 @@ Verifying the number of faces doesn't verify the order of the faces.
 Test 3: Colour code the mesh facets.
 May implement something similar to this: https://stackoverflow.com/questions/28245327/filling-triangles-in-matplotlib-triplot-with-individual-colors.
 
+<img width="832" alt="FirstColourFlattenedMapping" src="https://user-images.githubusercontent.com/18120151/85958973-886f7f80-b967-11ea-8e1e-8563b4f48f8d.png">
+<img width="828" alt="SecondColourFlattenedMapping" src="https://user-images.githubusercontent.com/18120151/85958981-8a394300-b967-11ea-8ef1-17568496113a.png">
+
 Test 4: Create vertical lines on the Generated Poisson mesh and then transfer the lines to the flattened mesh.
 This is interesting.  The vertical lines seem to be rotated and flipped on the Generated Poisson mesh.  However, when the lines are transferred to the flattened mesh, they appear to render in the proper orientation.  However, since the flattened mesh is a circle, it is hard determine.
 The transferred lines still do not behave well.  The transferred lines are jagged and some actually overlap themselves.
