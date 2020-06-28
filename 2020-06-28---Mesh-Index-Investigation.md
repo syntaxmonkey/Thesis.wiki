@@ -17,7 +17,9 @@ i. Verify number of faces are the same before and after BFF.  Verified.
 Verifying the number of faces doesn't verify the order of the faces.
 
 Test 3: Colour code the mesh facets.
-May implement something similar to this: https://stackoverflow.com/questions/28245327/filling-triangles-in-matplotlib-triplot-with-individual-colors.
+Implement something similar to this: https://stackoverflow.com/questions/28245327/filling-triangles-in-matplotlib-triplot-with-individual-colors.
+
+Turns out that the indices are the same.
 
 <img width="600" alt="FirstColourFlattenedMapping" src="https://user-images.githubusercontent.com/18120151/85958973-886f7f80-b967-11ea-8e1e-8563b4f48f8d.png">
 <img width="600" alt="SecondColourFlattenedMapping" src="https://user-images.githubusercontent.com/18120151/85958981-8a394300-b967-11ea-8ef1-17568496113a.png">
