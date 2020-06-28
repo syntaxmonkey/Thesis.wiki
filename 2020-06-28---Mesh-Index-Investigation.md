@@ -21,6 +21,7 @@ Test 3: Colour code the mesh facets.
 Test 4: Create vertical lines on the Generated Poisson mesh and then transfer the lines to the flattened mesh.
 This is interesting.  The vertical lines seem to be rotated and flipped on the Generated Poisson mesh.  However, when the lines are transferred to the flattened mesh, they appear to render in the proper orientation.  However, since the flattened mesh is a circle, it is hard determine.
 The transferred lines still do not behave well.  The transferred lines are jagged and some actually overlap themselves.
+
 <img width="600" alt="StraighLinesOnGeneratedMesh" src="https://user-images.githubusercontent.com/18120151/85957337-7cc98c00-b95a-11ea-92e0-a27ec95c31c6.png">
 
 <img width="600" alt="JaggedLinesTransferred" src="https://user-images.githubusercontent.com/18120151/85957297-32e0a600-b95a-11ea-9d92-7a0b18340a73.png">
