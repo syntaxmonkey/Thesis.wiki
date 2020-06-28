@@ -13,7 +13,8 @@ Results:  The second instance of the flattened mesh is identical to the first fl
 Order of operations: 1. Generated Poisson distribution mesh, 2. BFF flatten the mesh, 3. Draw vertical lines on flattened mesh and transfer them to original Poisson distribution mesh, 4. BFF flatten the mesh a second time, 5. Transfer the lines from the Poisson distribution mesh to the second flattened mesh.  The lines on the flattened meshes were both vertical.  This implies that BFF does maintain some order of indices.
 
 Test2: Double check how the workflow writes the Poisson distribution mesh to file and how we parse the flattened mesh file.
-Results:
+i. Verified number of faces are the same before and after BFF.
+
 
 
 
