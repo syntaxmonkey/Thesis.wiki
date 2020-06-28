@@ -17,7 +17,7 @@ i. Verify number of faces are the same before and after BFF.  Verified.
 Verifying the number of faces doesn't verify the order of the faces.
 
 Test 3: Colour code the mesh facets.
-May implement something similar to this: https://stackoverflow.com/questions/28245327/filling-triangles-in-matplotlib-triplot-with-individual-colors
+May implement something similar to this: https://stackoverflow.com/questions/28245327/filling-triangles-in-matplotlib-triplot-with-individual-colors.
 
 Test 4: Create vertical lines on the Generated Poisson mesh and then transfer the lines to the flattened mesh.
 This is interesting.  The vertical lines seem to be rotated and flipped on the Generated Poisson mesh.  However, when the lines are transferred to the flattened mesh, they appear to render in the proper orientation.  However, since the flattened mesh is a circle, it is hard determine.
