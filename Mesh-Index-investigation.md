@@ -19,7 +19,7 @@ Verifying the number of faces doesn't verify the order of the faces.
 Test 3: Colour code the mesh facets.
 
 Test 4: Create vertical lines on the Generated Poisson mesh and then transfer the lines to the flattened mesh.
-
+This is interesting.  The vertical lines seem to be rotated and flipped on the Generated Poisson mesh.  However, when the lines are transferred to the flattened mesh, they appear to render in the proper orientation.  However, since the flattened mesh is a circle, it is hard determine.
 
 
 
