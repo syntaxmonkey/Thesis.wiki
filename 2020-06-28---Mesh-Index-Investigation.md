@@ -26,6 +26,9 @@ The transferred lines still do not behave well.  The transferred lines are jagge
 
 <img width="600" alt="JaggedLinesTransferred" src="https://user-images.githubusercontent.com/18120151/85957297-32e0a600-b95a-11ea-9d92-7a0b18340a73.png">
 
+We had suspicions that the jaggedness is caused by the BFF transformation changing the index of the triangles.  If it is BFF, then it changes the triangle index consistently.  We flattened the same source mesh multiple times and obtained the same resulting flattened mesh each time.
+
+
 
 TODO:
 1. Generate the Mesh with coloured facets.  The colour will be based on the index of the facet.  Hopefully this will allow us to determine when the indices lose their ordering.  Create validation procedures to confirm index.
