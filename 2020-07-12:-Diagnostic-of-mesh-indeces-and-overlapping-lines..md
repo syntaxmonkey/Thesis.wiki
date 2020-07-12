@@ -21,6 +21,16 @@ Plotting each line using a different colour and different dot marker reveals tha
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87255886-9c81a980-c45c-11ea-92da-a07f21af0f80.png">
 
+## Take a closer look at barycentric transformation
+
+The barycentric coordinate transformation does not appear to be working correctly.  What is the cause?
+
+1. Mixing x-y coordinates?
+2. Mixing the vertices?
+3. Vertices order are being rearranged in the Mesh file?
+
+
+
 
  
 
