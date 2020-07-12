@@ -1,0 +1,11 @@
+# Investigate line transfer
+
+In the current implementation, lines transferred from the Generated Mesh (original) to the Flattened Mesh (Flat Triangulation) does not work properly.  The transferred lines appear to be jagged and in some cases the lines overlap with themselves.
+
+We'll try several approaches.
+1. Plotting through animation.  This will allow us to confirm that the 
+2. Check that the indexing is correct when we create the Mesh file.
+3. Check that the indexing is correct when we read the Mesh file.
+4. Plot the dots compose the line.
+
+
