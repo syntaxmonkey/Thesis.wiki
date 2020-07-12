@@ -13,6 +13,9 @@ We'll try several approaches.
 
 Plotting the points reveals that the lines do not overlap themselves, but do overlap other lines.
 
-<img width="837" alt="image" src="https://user-images.githubusercontent.com/18120151/87253307-3be87180-c448-11ea-9db9-ecba49f5ca5a.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87253307-3be87180-c448-11ea-9db9-ecba49f5ca5a.png">
+
+Attempting to plot each line a different colour reveals the following:
+
 
 
