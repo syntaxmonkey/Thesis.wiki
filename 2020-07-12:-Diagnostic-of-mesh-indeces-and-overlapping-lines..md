@@ -17,6 +17,9 @@ Plotting the points along the lines provides additional information.  It appears
 
 Plotting each line using a different colour and different dot marker reveals that **most** of the lines do not overlap, but there are some that do.  There may be a problem in the barycentric process.
 
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87255886-9c81a980-c45c-11ea-92da-a07f21af0f80.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87255889-a3a8b780-c45c-11ea-99f3-530150098a9d.png">
  
 
 
