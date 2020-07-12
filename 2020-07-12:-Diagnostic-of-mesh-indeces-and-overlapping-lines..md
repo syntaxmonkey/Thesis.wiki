@@ -25,9 +25,9 @@ Plotting each line using a different colour and different dot marker reveals tha
 
 The barycentric coordinate transformation does not appear to be working correctly.  What is the cause?
 
-1. Mixing x-y coordinates?  Looking at the code, we are not mixing the x-y values.
+1. Mixing x-y coordinates?  **Looking at the code, we are not mixing the x-y values**.
 
-2. Mixing the vertices?  Looking at the code, we are not mixing the vertices.
+2. Mixing the vertices?  **Looking at the code, we are not mixing the vertices**.
 
 3. Vertices order are being rearranged in the Mesh file?
 
