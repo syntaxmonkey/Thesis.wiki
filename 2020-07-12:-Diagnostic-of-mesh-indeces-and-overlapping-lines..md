@@ -9,3 +9,8 @@ We'll try several approaches.
 4. Plot the dots compose the line.
 
 
+## Plot the dots that compose the line
+
+Plotting the points reveals that the lines do not overlap themselves, but do overlap other lines.
+
+
