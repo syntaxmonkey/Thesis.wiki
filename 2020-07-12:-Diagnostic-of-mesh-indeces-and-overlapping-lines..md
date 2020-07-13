@@ -31,7 +31,7 @@ The barycentric coordinate transformation does not appear to be working correctl
 
 3. Vertices order are being rearranged in the Mesh file?
 
-* Try rotating the vertices in the triangles.
+* Try rotating the vertices in the triangles during the barycentric calculations.
 
 
 
