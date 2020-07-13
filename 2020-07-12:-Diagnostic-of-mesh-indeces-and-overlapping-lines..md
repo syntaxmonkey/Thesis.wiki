@@ -31,13 +31,13 @@ The barycentric coordinate transformation does not appear to be working correctl
 
 3. Vertices order are being rearranged in the Mesh file?
 
-* Try rotating the vertices in the triangles during the barycentric calculations.  **Rotating the vertices in the target triangle does fix the problem: _vertices = vertices[2:] + vertices[:2]_**.  This implies that BFF causes the vertices to be rotated.
+* Try rotating the vertices in the triangles during the barycentric calculations.  **Rotating the vertices in the target triangle does fix the problem: _vertices = vertices[2:] + vertices[:2]_**.  Still unclear what is causing the vertices to be rotated.
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87272059-25233880-c4a3-11ea-8a9b-9e23803aec31.png">
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87272065-2b191980-c4a3-11ea-981c-4986f8180c99.png">
 
-
+## The barycentric transformation rotation changes depending on the source Mesh.  If the source is the flattened Mesh, then we need to use _vertices = vertices[2:] + vertices[:2]_.  Otherwise, if the source is the Generated Mesh, we need to use _vertices = vertices[1:] + vertices[:1]_.
 
 
  
