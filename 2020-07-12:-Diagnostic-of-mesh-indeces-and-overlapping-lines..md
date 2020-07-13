@@ -37,7 +37,7 @@ The barycentric coordinate transformation does not appear to be working correctl
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87272065-2b191980-c4a3-11ea-981c-4986f8180c99.png">
 
-## The barycentric transformation rotation changes depending on the source Mesh.  If the source is the flattened Mesh, then we need to use _vertices = vertices[2:] + vertices[:2]_.  Otherwise, if the source is the Generated Mesh, we need to use _vertices = vertices[1:] + vertices[:1]_.
+**The barycentric transformation rotation changes depending on the source Mesh.  If the source is the flattened Mesh, then we need to use _vertices = vertices[2:] + vertices[:2]_.  Otherwise, if the source is the Generated Mesh, we need to use _vertices = vertices[1:] + vertices[:1]_.**
 
 
  
