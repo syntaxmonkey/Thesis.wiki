@@ -54,7 +54,9 @@ We will take the following approaches to improve line density.
 
 We were able to generate LineSeed points based on the original mask.  The LineSeed points were then used as the x value for the lines.
 
-Here is a screenshot of the vertical lines plotted on the original Mesh and then transferred to the flattened Mesh.
+Here is a screenshot of the vertical lines plotted on the original Mesh and then transferred to the flattened Mesh.  The radius for the LineSeed points was equal to the original Mesh.
 
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87625334-e4702d00-c6f7-11ea-95dd-1f5d7629aa6e.png">
 
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87625343-edf99500-c6f7-11ea-90ff-72d436707586.png">
 
