@@ -81,4 +81,5 @@ When we implement buckets for LineSeed points, the lines are much more evenly di
 
 <img width="819" alt="image" src="https://user-images.githubusercontent.com/18120151/87628409-dbcf2500-c6fe-11ea-9068-7bd91175c231.png">
 
-
+TODO:
+1. We currently plot the vertical lines on the original Mesh.  We need to draw the vertical lines on the flat Mesh.  We need to convert the LinePoints from the original Mesh coordinates into the flat Mesh coordinates.
