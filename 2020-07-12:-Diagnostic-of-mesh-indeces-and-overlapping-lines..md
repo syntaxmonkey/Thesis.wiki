@@ -66,3 +66,10 @@ With the LineSeed radius set to twice the original radius we obtain the followin
 <img width="814" alt="image" src="https://user-images.githubusercontent.com/18120151/87625706-d078fb00-c6f8-11ea-97a7-0d613d809878.png">
 
 
+With the LineSeed radius set to three times the original radius we obtain the following images.
+<img width="808" alt="image" src="https://user-images.githubusercontent.com/18120151/87625796-0b7b2e80-c6f9-11ea-8fa4-109dc82152a0.png">
+
+<img width="806" alt="image" src="https://user-images.githubusercontent.com/18120151/87625809-11710f80-c6f9-11ea-9907-429cd46a50c7.png">
+
+We still have uneven line density.  To alleviate the line distribution, we can create buckets that span a specific range.  We can then enforce that each bucket only contains one line.
+
