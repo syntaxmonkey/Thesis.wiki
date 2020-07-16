@@ -60,3 +60,9 @@ Here is a screenshot of the vertical lines plotted on the original Mesh and then
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87625343-edf99500-c6f7-11ea-90ff-72d436707586.png">
 
+With the LineSeed radius set to twice the original radius we obtain the following images.
+<img width="818" alt="image" src="https://user-images.githubusercontent.com/18120151/87625697-c9ea8380-c6f8-11ea-9ea8-ecf046b28766.png">
+
+<img width="814" alt="image" src="https://user-images.githubusercontent.com/18120151/87625706-d078fb00-c6f8-11ea-97a7-0d613d809878.png">
+
+
