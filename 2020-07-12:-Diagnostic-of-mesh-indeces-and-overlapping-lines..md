@@ -73,3 +73,12 @@ With the LineSeed radius set to three times the original radius we obtain the fo
 
 We still have uneven line density.  To alleviate the line distribution, we can create buckets that span a specific range.  We can then enforce that each bucket only contains one line.
 
+### Implementing buckets for LineSeed
+
+When we implement buckets for LineSeed points, the lines are much more evenly distributed.  Here are some results when we created buckets that are 3 times the size of the original Mesh radius.
+
+<img width="814" alt="image" src="https://user-images.githubusercontent.com/18120151/87628398-d540ad80-c6fe-11ea-9b92-a37f85c72e10.png">
+
+<img width="819" alt="image" src="https://user-images.githubusercontent.com/18120151/87628409-dbcf2500-c6fe-11ea-9068-7bd91175c231.png">
+
+
