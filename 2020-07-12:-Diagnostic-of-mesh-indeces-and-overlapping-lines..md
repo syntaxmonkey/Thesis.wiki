@@ -43,7 +43,18 @@ The barycentric coordinate transformation does not appear to be working correctl
 TODO:
 1. Improve the line drawing algorithm.  Currently we use static values for line densities and dot densities.  This fails when the line density is greater than the triangle density.
 
+# Improving line density
+
+We will take the following approaches to improve line density.
+1. Generate Poisson distributed points using the original mask.  This set of points will be called the LineSeed points.  When drawing vertical lines, we will use the x values from the LineSeed points for drawing the line.  
+2. Vary the Poisson distrnce of the LineSeed points.  Try various multiples of the original Poisson distance.
 
 
-Test test
+## Generating LineSeed points
+
+We were able to generate LineSeed points based on the original mask.  The LineSeed points were then used as the x value for the lines.
+
+Here is a screenshot of the vertical lines plotted on the original Mesh and then transferred to the flattened Mesh.
+
+
 
