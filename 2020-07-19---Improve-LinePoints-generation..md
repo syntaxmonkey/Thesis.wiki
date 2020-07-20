@@ -3,3 +3,7 @@ TODO:
 2. We want to add LinePoints to the Mesh objects.  Will make it easier to transfer between the two Original Mesh and the Flattened Mesh.
 3. Utilize the intersection of the Mesh with the vertical lines as the LineSeed points.  Current implementing a line walk with small increments.  May be able to utilize the following approach: https://stackoverflow.com/questions/28766692/intersection-of-two-graphs-in-python-find-the-x-value
 
+## Drawing Vertical lines on Flatten Image
+
+Can now transfer the LineSeeds to the Flatten Image and Draw the Vertical lines.
+
