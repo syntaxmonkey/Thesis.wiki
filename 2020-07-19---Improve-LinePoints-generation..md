@@ -1,3 +1,4 @@
 TODO:
+1. We currently plot the vertical lines on the original Mesh. We need to draw the vertical lines on the flat Mesh. We need to convert the LinePoints from the original Mesh coordinates into the flat Mesh coordinates.
+2. We want to add LinePoints to the Mesh objects.  Will make it easier to transfer between the two Original Mesh and the Flattened Mesh.
 
-We currently plot the vertical lines on the original Mesh. We need to draw the vertical lines on the flat Mesh. We need to convert the LinePoints from the original Mesh coordinates into the flat Mesh coordinates.
