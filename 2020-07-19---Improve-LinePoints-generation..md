@@ -5,7 +5,7 @@ TODO:
 
 ## Drawing Vertical lines on Flatten Image
 
-Can now transfer the LineSeeds to the Flatten Image and Draw the Vertical lines.
+#1. Can now transfer the LineSeeds to the Flatten Image and Draw the Vertical lines.  Although the lines are relatively well distributed throughout the Flattened Mesh, the Generated Mesh has regions that are not covered.
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87896945-c9fbc380-ca17-11ea-92ef-dc672e5b9344.png"/>
 
