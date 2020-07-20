@@ -13,12 +13,17 @@ Can now transfer the LineSeeds to the Flatten Image and Draw the Vertical lines.
 ## How do we improve coverage?
 
 1. We could generate the LineSeeds in such a way that every triangle has at least one line through it?  Could be an expensive process.  Could also result in overly dense.  May result in an optimization problem.
-2. 
 
 
 ## How many regions do not generate trifinder?
 
 Running diagnostics to determine the number of regions that fail trifinder generation.
+
+Was able to generate some diagnostics to determine how many regions can successfully produce a trifinder.
+Total regions: 45
+Regions with successful trifinder: 37
+About 82% can generate trifinder.
+
 
 
 
