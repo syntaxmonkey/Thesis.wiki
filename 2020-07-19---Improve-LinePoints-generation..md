@@ -7,6 +7,6 @@ TODO:
 
 Can now transfer the LineSeeds to the Flatten Image and Draw the Vertical lines.
 
-![image](https://user-images.githubusercontent.com/18120151/87896945-c9fbc380-ca17-11ea-92ef-dc672e5b9344.png)
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87896945-c9fbc380-ca17-11ea-92ef-dc672e5b9344.png/>
 
-![image](https://user-images.githubusercontent.com/18120151/87896954-d253fe80-ca17-11ea-9e85-e003e1fd8756.png)
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/87896954-d253fe80-ca17-11ea-9e85-e003e1fd8756.png/>
