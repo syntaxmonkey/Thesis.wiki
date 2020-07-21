@@ -25,8 +25,9 @@ Regions with successful trifinder: 37
 About 82% can generate trifinder.
 
 
-## Creating graph for adjacent triangles: 
+## Creating **Dual of Triangulation:**
 ![image](https://user-images.githubusercontent.com/18120151/88105697-515d4a00-cb72-11ea-9dad-214c37ea08ae.png)
+
 
 
 
