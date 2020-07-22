@@ -28,6 +28,13 @@ About 82% can generate trifinder.
 ## Creating **Dual of Triangulation:**
 ![image](https://user-images.githubusercontent.com/18120151/88105697-515d4a00-cb72-11ea-9dad-214c37ea08ae.png)
 
+1. Generate red dot.
+2. Produce vertical line based on red dot.
+3. Determine which edge the vertical line intersects.
+4. Place LineSeed where the vertical line intersects with the edge.
+5. Based on the intersecting edge, determine the next triangle the vertical line will intersect.
+6. Go back to step 3 until we are outside the trifinder.
+
 
 
 
