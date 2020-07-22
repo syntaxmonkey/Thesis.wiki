@@ -35,6 +35,10 @@ About 82% can generate trifinder.
 5. Based on the intersecting edge, determine the next triangle the vertical line will intersect.
 6. Go back to step 3 until we are outside the trifinder.
 
+# Generating the Dual of Triangulation
+
+We want to create a TriangulationDualGraph.  The triangles represent the nodes while the edges represent the connections between the nodes.  Adding metadata for other uses, such as determining the outer vertices, outer triangles, and outer edges.
+
 
 
 
