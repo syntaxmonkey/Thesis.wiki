@@ -39,6 +39,8 @@ About 82% can generate trifinder.
 
 We want to create a TriangulationDualGraph.  The triangles represent the nodes while the edges represent the connections between the nodes.  Adding metadata for other uses, such as determining the outer vertices, outer triangles, and outer edges.
 
+1. We have all the pieces: vertex points, triangles, neighbours, and edges.  We generated the points to form the Mesh.  The Neighbours, Triangles, and Edges are produced by the matplotlib.tri.Triangulation.
+2. 
 
 
 
