@@ -44,4 +44,11 @@ We want to create a TriangulationDualGraph.  The triangles represent the nodes w
 
 
 
+# Created Dual Graph
+
+We now have the DualGraph created.  How do we test it?
+1. Determine all the exterior triangles and then highlight all exterior triangles.
+2. Draw vertical straight line and produce dots at all the edge intersections.
+
+
 
