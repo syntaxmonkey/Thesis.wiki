@@ -53,7 +53,6 @@ We now have the DualGraph created.  How do we test it?
 
 ## Can pick a random triangle to highlight.  Also highlight the neighbour triangles.
 
-In the image below, we see that a selected triangle has a white border.  The neighbours of the of the selected triangle are highlighted in red.  There are 
+In the image below, we see that a selected triangle has a white border.  The neighbours of the of the selected triangle are highlighted in magenta.  There are also highlighted red triangles which are used to validate mesh orientation.
 
-<img width="519" alt="image" src="https://user-images.githubusercontent.com/18120151/88389924-770e6d00-cd85-11ea-8f2b-342e6d427c07.png">
-
+<img width="509" alt="image" src="https://user-images.githubusercontent.com/18120151/88390401-424ee580-cd86-11ea-8307-85041b4d36bf.png">
