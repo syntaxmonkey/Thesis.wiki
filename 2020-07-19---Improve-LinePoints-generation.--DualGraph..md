@@ -53,7 +53,7 @@ We now have the DualGraph created.  How do we test it?
 
 ## Can pick a random triangle to highlight.  Also highlight the neighbour triangles.
 
-In the image below, we see that a selected triangle has a white border.  The neighbours of the of the selected triangle are highlighted in red.
+In the image below, we see that a selected triangle has a white border.  The neighbours of the of the selected triangle are highlighted in red.  There are 
 
-
+<img width="519" alt="image" src="https://user-images.githubusercontent.com/18120151/88389924-770e6d00-cd85-11ea-8f2b-342e6d427c07.png">
 
