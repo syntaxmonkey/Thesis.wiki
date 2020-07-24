@@ -51,4 +51,9 @@ We now have the DualGraph created.  How do we test it?
 2. Draw vertical straight line and produce dots at all the edge intersections.
 3. Pick a random triangle and highlight red.  Highlight the neighbours green.
 
+## Can pick a random triangle to highlight.  Also highlight the neighbour triangles.
+
+In the image below, we see that a selected triangle has a white border.  The neighbours of the of the selected triangle are highlighted in red.
+
+
 
