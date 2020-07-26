@@ -65,8 +65,8 @@ We can now do the following:
 3. Determine the triangles that are connected to a point.
 4. Determine the edges that are connected to a point.
 
-As a demonstration of the first two pieces of functionality, we are able to mark the exterior points with a red stars and exterior edges are marked with thick cyan lines.
+As a demonstration of the first two pieces of functionality, we are able to mark the exterior points with a blue stars and exterior edges are marked with thick magenta lines.
 
-<img width="648" alt="image" src="https://user-images.githubusercontent.com/18120151/88468623-4e38c580-ceb4-11ea-9570-6658bdc55b1a.png">
+<img width="654" alt="image" src="https://user-images.githubusercontent.com/18120151/88470773-cca26100-cece-11ea-9158-2debf545518d.png">
 
-<img width="681" alt="image" src="https://user-images.githubusercontent.com/18120151/88468626-53961000-ceb4-11ea-8c26-8ee3947a1e00.png">
+<img width="677" alt="image" src="https://user-images.githubusercontent.com/18120151/88470774-d1ffab80-cece-11ea-98a2-cdf5054c424e.png">
