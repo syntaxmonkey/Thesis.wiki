@@ -56,3 +56,13 @@ We now have the DualGraph created.  How do we test it?
 In the image below, we see that a selected triangle has a white border.  The neighbours of the of the selected triangle are highlighted in magenta.  There are also highlighted red triangles which are used to validate mesh orientation.
 
 <img width="509" alt="image" src="https://user-images.githubusercontent.com/18120151/88390401-424ee580-cd86-11ea-8307-85041b4d36bf.png">
+
+## DualGraph working
+
+We can now do the following:
+1. Generate list of exterior points.
+2. Generate list of exterior edges.
+3. Determine the triangles that are connected to a point.
+4. Determine the edges that are connected to a point.
+
+As a demonstration of the first two pieces of functionality, we are able to mark the exterior points with a red stars and exterior edges are marked with thick cyan lines.
