@@ -66,3 +66,7 @@ We can now do the following:
 4. Determine the edges that are connected to a point.
 
 As a demonstration of the first two pieces of functionality, we are able to mark the exterior points with a red stars and exterior edges are marked with thick cyan lines.
+
+<img width="658" alt="image" src="https://user-images.githubusercontent.com/18120151/88468592-f306d300-ceb3-11ea-9ed4-e23031990e7d.png">
+
+<img width="671" alt="image" src="https://user-images.githubusercontent.com/18120151/88468594-f7cb8700-ceb3-11ea-8d9a-40c6213f9bdf.png">
