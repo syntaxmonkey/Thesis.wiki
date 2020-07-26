@@ -1,6 +1,10 @@
 # Vertical Lines based on Exterior points
 
-We can now draw vertical lines starting from the exterior points. The following screenshots illustrate the results.  We are still incrementing the by a static amount.  As a result, the lines that run through the high triangle density areas still do not cover the whole image.
+We can now draw vertical lines starting from the exterior points. The following screenshots illustrate the results of drawing vertical lines on the Flat Triangulation and transferring to the Generated Mesh.  When drawing the vertical lines, we the by a static amount.  As a result, the lines that run through the high triangle density areas still do not cover the whole image.
+
+<img width="819" alt="image" src="https://user-images.githubusercontent.com/18120151/88492459-f2844000-cf78-11ea-96b7-178696db11ce.png">
+
+<img width="661" alt="image" src="https://user-images.githubusercontent.com/18120151/88492464-f6b05d80-cf78-11ea-8554-dc3d2257b652.png">
 
 
 
