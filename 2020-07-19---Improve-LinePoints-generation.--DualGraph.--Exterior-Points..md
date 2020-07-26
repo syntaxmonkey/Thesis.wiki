@@ -67,6 +67,6 @@ We can now do the following:
 
 As a demonstration of the first two pieces of functionality, we are able to mark the exterior points with a red stars and exterior edges are marked with thick cyan lines.
 
-<img width="658" alt="image" src="https://user-images.githubusercontent.com/18120151/88468592-f306d300-ceb3-11ea-9ed4-e23031990e7d.png">
+<img width="648" alt="image" src="https://user-images.githubusercontent.com/18120151/88468623-4e38c580-ceb4-11ea-9570-6658bdc55b1a.png">
 
-<img width="671" alt="image" src="https://user-images.githubusercontent.com/18120151/88468594-f7cb8700-ceb3-11ea-8d9a-40c6213f9bdf.png">
+<img width="681" alt="image" src="https://user-images.githubusercontent.com/18120151/88468626-53961000-ceb4-11ea-8c26-8ee3947a1e00.png">
