@@ -1,6 +1,6 @@
 TODO:
 1. We currently plot the vertical lines on the original Mesh. We need to draw the vertical lines on the flat Mesh. We need to convert the LinePoints from the original Mesh coordinates into the flat Mesh coordinates.
-2. Utilize the intersection of the Mesh with the vertical lines as the LineSeed points.  Current implementing a line walk with small increments.  May be able to utilize the following approach: https://stackoverflow.com/questions/28766692/intersection-of-two-graphs-in-python-find-the-x-value
+2. Utilize the intersection of the Mesh with the vertical lines as the LineSeed points.  Current implementing a line walk with small increments.  May be able to utilize the following approach: https://stackoverflow.com/questions/3838329/how-can-i-check-if-two-segments-intersect
 
 ## Drawing Vertical lines on Flatten Image
 
