@@ -70,3 +70,9 @@ As a demonstration of the first two pieces of functionality, we are able to mark
 <img width="654" alt="image" src="https://user-images.githubusercontent.com/18120151/88470773-cca26100-cece-11ea-9158-2debf545518d.png">
 
 <img width="677" alt="image" src="https://user-images.githubusercontent.com/18120151/88470774-d1ffab80-cece-11ea-98a2-cdf5054c424e.png">
+
+We can display similar information on the respective flattened meshes.
+
+<img width="821" alt="image" src="https://user-images.githubusercontent.com/18120151/88470902-48e97400-ced0-11ea-8c77-6c7ac2b1d720.png">
+
+<img width="818" alt="image" src="https://user-images.githubusercontent.com/18120151/88470906-50108200-ced0-11ea-9c13-92a05e4fe6f7.png">
