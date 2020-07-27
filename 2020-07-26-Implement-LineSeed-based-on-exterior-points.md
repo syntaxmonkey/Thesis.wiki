@@ -6,5 +6,8 @@ We can now draw vertical lines starting from the exterior points. The following 
 
 <img width="661" alt="image" src="https://user-images.githubusercontent.com/18120151/88492464-f6b05d80-cf78-11ea-8554-dc3d2257b652.png">
 
+# Drawing the vertical lines by finding where a reference line intersects with the triangle edges.  Will place a point at each intersection.
+
+Using the following approach to determine which edge intersects with reference line: https://stackoverflow.com/questions/3838329/how-can-i-check-if-two-segments-intersect
 
 
