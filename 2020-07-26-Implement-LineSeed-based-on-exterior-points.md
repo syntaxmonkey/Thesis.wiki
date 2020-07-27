@@ -22,5 +22,5 @@ Using the exterior points, we can now draw a line to the first edge intersection
 
 ## Drawing next intersections
 
-Not completely working yet.  For some reason, the lines terminate prematurely.  Could be a data structure problem.
+Not completely working yet.  For some reason, the lines terminate prematurely.  There is a logic problem in the FindNextIntersection or the data structures.
 
