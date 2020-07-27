@@ -34,3 +34,5 @@ TODO:
 
 4. Generate hatching?  Line density can be based on intensity of the region.
 4. 
+
+5. Thesis template: http://gigl.scs.carleton.ca/codefiles
