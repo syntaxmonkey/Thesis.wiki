@@ -8,6 +8,6 @@ We can now draw vertical lines starting from the exterior points. The following 
 
 # Drawing the vertical lines by finding where a reference line intersects with the triangle edges.  Will place a point at each intersection.
 
-Using the following approach to determine which edge intersects with reference line: https://stackoverflow.com/questions/3838329/how-can-i-check-if-two-segments-intersect
+Using the following approach to determine which edge intersects with reference line: https://www.kite.com/python/answers/how-to-check-if-two-line-segments-intersect-in-python
 
 
