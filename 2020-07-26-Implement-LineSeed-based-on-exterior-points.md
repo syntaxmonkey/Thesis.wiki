@@ -18,3 +18,9 @@ Using the exterior points, we can now draw a line to the first edge intersection
 <img width="637" alt="image" src="https://user-images.githubusercontent.com/18120151/88499598-5831f580-cf94-11ea-8ddf-9c271213c3df.png">
 
 <img width="813" alt="image" src="https://user-images.githubusercontent.com/18120151/88499609-5cf6a980-cf94-11ea-8055-f5553b2674ee.png">
+
+
+## Drawing next intersections
+
+Not completely working yet.  For some reason, the lines terminate prematurely.  Could be a data structure problem.
+
