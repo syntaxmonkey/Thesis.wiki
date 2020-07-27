@@ -36,3 +36,4 @@ TODO:
 4. 
 
 5. Thesis template: http://gigl.scs.carleton.ca/codefiles
+6. Potential alternative approach to line intersection detection: https://gist.github.com/danieljfarrell/faf7c4cafd683db13cbc
