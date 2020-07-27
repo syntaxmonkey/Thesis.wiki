@@ -12,7 +12,9 @@ Using the following approach to determine which edge intersects with reference l
 
 ## Draw the first intersection
 
-Using the exterior points, we can now draw a line to the first edge intersection.
+Using the exterior points, we can now draw a line to the first edge intersection.  The vertical lines alternate between magenta, white, and red.  The containing triangle is highlighted in magenta.
 
+<img width="660" alt="image" src="https://user-images.githubusercontent.com/18120151/88499264-54ea3a00-cf93-11ea-82db-83d6435902f2.png">
 
+<img width="816" alt="image" src="https://user-images.githubusercontent.com/18120151/88499334-86630580-cf93-11ea-8309-3dbe23eb9858.png">
 
