@@ -24,3 +24,13 @@ Using the exterior points, we can now draw a line to the first edge intersection
 
 Not completely working yet.  For some reason, the lines terminate prematurely.  There is a logic problem in the FindNextIntersection or the data structures.
 
+TODO:
+1. Fix defect on the last edge intersection.
+2. Merge the regions back together.  
+2a. Once working, try out the full merge on several images.
+2b. 
+3. BFF still consistently fails in some cases.  Try expanding the Mask for each attempt.
+
+
+4. Generate hatching?  Line density can be based on intensity of the region.
+4. 
