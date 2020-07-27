@@ -10,4 +10,9 @@ We can now draw vertical lines starting from the exterior points. The following 
 
 Using the following approach to determine which edge intersects with reference line: https://www.kite.com/python/answers/how-to-check-if-two-line-segments-intersect-in-python
 
+## Draw the first intersection
+
+Using the exterior points, we can now draw a line to the first edge intersection.
+
+
 
