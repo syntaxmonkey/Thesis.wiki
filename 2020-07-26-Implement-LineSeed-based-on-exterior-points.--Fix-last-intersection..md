@@ -44,3 +44,7 @@ TODO:
 We will try detect the last edge intersection.  Once we detect the last edge intersection, we will reduce the length to 99% of the actual length.  Will need to test out some values.
 
 Now the functionality is working.  The vertical lines on the Flat Triangulation now go from edge to edge.
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/88755256-bbf02600-d12e-11ea-83b3-c27a690c9b8c.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/88755264-c1e60700-d12e-11ea-8f7c-386683933e98.png">
