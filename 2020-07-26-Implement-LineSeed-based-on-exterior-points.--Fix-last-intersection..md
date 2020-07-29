@@ -37,3 +37,8 @@ TODO:
 
 5. Thesis template: http://gigl.scs.carleton.ca/codefiles
 6. Potential alternative approach to line intersection detection: https://gist.github.com/danieljfarrell/faf7c4cafd683db13cbc
+
+
+# Fix defect on the last edge intersection.
+
+We will try detect the last edge intersection.  Once we detect the last edge intersection, we will reduce the length to 99% of the actual length.  Will need to test out some values.
