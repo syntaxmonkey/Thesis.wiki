@@ -42,3 +42,5 @@ TODO:
 # Fix defect on the last edge intersection.
 
 We will try detect the last edge intersection.  Once we detect the last edge intersection, we will reduce the length to 99% of the actual length.  Will need to test out some values.
+
+Now the functionality is working.  The vertical lines on the Flat Triangulation now go from edge to edge.
