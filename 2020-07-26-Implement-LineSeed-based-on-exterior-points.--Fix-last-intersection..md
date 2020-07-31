@@ -48,3 +48,11 @@ Now the functionality is working.  The vertical lines on the Flat Triangulation 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/88755256-bbf02600-d12e-11ea-83b3-c27a690c9b8c.png">
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/88755264-c1e60700-d12e-11ea-8f7c-386683933e98.png">
+
+# Rotating the original image CW 90
+
+Can now rotate the original mesh Clock Wise 90 degrees.  The contours lines are also rotated.
+
+<img width="673" alt="image" src="https://user-images.githubusercontent.com/18120151/88990176-4bbadf00-d2ab-11ea-9bbe-f9625cf1d18a.png">
+
+<img width="843" alt="image" src="https://user-images.githubusercontent.com/18120151/88990241-760c9c80-d2ab-11ea-89be-f5079024cb70.png">
