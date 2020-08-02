@@ -14,6 +14,8 @@ We have the regionMap variable hashmap?  Yes.  We can obtain the coordinates in 
 
 As it turns out, the "topLeft" are actually the intersection of the top pixel and the left most pixel.  It is NOT the topLeft active pixel.
 
+`topLeft = (np.max(regionCoordinates), np.max(regionCoordinates))`
+
 <img width="820" alt="image" src="https://user-images.githubusercontent.com/18120151/89127013-441c5580-d4b8-11ea-8021-ffc613a896de.png">
 
 
