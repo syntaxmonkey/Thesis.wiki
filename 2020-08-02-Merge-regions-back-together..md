@@ -18,5 +18,7 @@ As it turns out, the "topLeft" is actually the intersection of the top pixel and
 
 <img width="820" alt="image" src="https://user-images.githubusercontent.com/18120151/89127013-441c5580-d4b8-11ea-8021-ffc613a896de.png">
 
+When generating the coordinates for the mask, we further pad the x,y coordinates by 5.  When we account for this padding, we finally find the actual top left corner.
+
 
 
