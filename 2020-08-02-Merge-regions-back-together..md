@@ -10,4 +10,9 @@ We have the regionMap variable hashmap?  Yes.  We can obtain the coordinates in 
 
 `regionCoordinates = regionMap.get(region)`
 
-Let's test this.  When drawing the raster, we can mark the topLeft pixel.
+### Let's test this.  When drawing the raster, we can mark the topLeft pixel.
+
+As it turns out, the "topLeft" are actually the largest values in the raster.  From a display perspective, this is actually the bottomRight pixel.  Notice the non-yellow pixel in the bottom right hand corner.
+
+
+
