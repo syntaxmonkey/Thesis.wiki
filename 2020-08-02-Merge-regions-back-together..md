@@ -20,5 +20,11 @@ As it turns out, the "topLeft" is actually the intersection of the top pixel and
 
 When generating the coordinates for the mask, we further pad the x,y coordinates by 5.  When we account for this padding, we finally find the actual top left corner.
 
+`shiftx, shifty = topLeft[0]-5, topLeft[1]-5`
+
 <img width="834" alt="image" src="https://user-images.githubusercontent.com/18120151/89127324-c1e16080-d4ba-11ea-95c7-6bf84d2fecbe.png">
+
+So, to place the contour lines back onto the original image, we need to perform the following transformation:
+
+`x, y = x + shiftx + 5, y + shifty + 5`
 
