@@ -12,7 +12,7 @@ We have the regionMap variable hashmap?  Yes.  We can obtain the coordinates in 
 
 ### Let's test this.  When drawing the raster, we can mark the topLeft pixel.
 
-As it turns out, the "topLeft" are actually the intersection of the top pixel and the left most pixel.  It is NOT the topLeft active pixel.
+As it turns out, the "topLeft" is actually the intersection of the top pixel and the left most pixel.  It is NOT the topLeft active pixel.
 
 `topLeft = (np.max(regionCoordinates), np.max(regionCoordinates))`
 
