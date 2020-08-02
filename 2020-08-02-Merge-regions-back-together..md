@@ -30,3 +30,6 @@ So, to place the contour lines back onto the original image, we need to perform 
 
 ## Recreating canvas of original image.
 
+Should be the same size as the original image.
+
+
