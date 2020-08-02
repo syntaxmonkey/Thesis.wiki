@@ -28,3 +28,5 @@ So, to place the contour lines back onto the original image, we need to perform 
 
 `x, y = x + shiftx + 5, y + shifty + 5`
 
+## Recreating canvas of original image.
+
