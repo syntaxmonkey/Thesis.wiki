@@ -32,4 +32,6 @@ So, to place the contour lines back onto the original image, we need to perform 
 
 Should be the same size as the original image.
 
+We have the region merging working.  Here is a screenshot of the original image regions along with the merged imaged of the first 10 regions.
+
 
