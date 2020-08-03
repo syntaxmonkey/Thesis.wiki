@@ -46,4 +46,6 @@ There are still some outstanding issues:
 
 ## Fixing the overlap
 
+1. Scale the generated contour lines by some fixed scale.
+2. Draw the lines such that the line ends diminish.
 
