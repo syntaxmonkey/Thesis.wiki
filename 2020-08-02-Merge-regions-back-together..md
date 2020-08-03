@@ -34,4 +34,12 @@ Should be the same size as the original image.
 
 We have the region merging working.  Here is a screenshot of the original image regions along with the merged imaged of the first 10 regions.
 
+<img width="820" alt="image" src="https://user-images.githubusercontent.com/18120151/89143368-57f7a400-d518-11ea-9565-de1f09f02685.png">
+
+<img width="1058" alt="image" src="https://user-images.githubusercontent.com/18120151/89143381-63e36600-d518-11ea-801b-8ed27fa77b9d.png">
+
+There are still some outstanding issues:
+1. Since we utilized the opening operation on the original mask, the contour lines will be larger than the original region size.  The contour lines take up more space than the original regions and somewhat overlap.
+2. The density of the lines is quite high.  We need to perform some level of line culling.
+
 
