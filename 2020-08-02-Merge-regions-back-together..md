@@ -49,3 +49,5 @@ There are still some outstanding issues:
 1. Scale the generated contour lines by some fixed scale.
 2. Draw the lines such that the line ends diminish.
 
+If we change the scale to 85%, we produce the following:
+<img width="1577" alt="image" src="https://user-images.githubusercontent.com/18120151/89145738-b70ce700-d51f-11ea-9906-3d1ffbebf783.png">
