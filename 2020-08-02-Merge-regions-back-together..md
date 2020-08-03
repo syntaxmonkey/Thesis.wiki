@@ -34,7 +34,7 @@ Should be the same size as the original image.
 
 We have the region merging working.  Here is a screenshot of the original image regions along with the merged imaged of the first 10 regions.
 
-<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89143368-57f7a400-d518-11ea-9565-de1f09f02685.png">
+<img width="820" alt="image" src="https://user-images.githubusercontent.com/18120151/89143368-57f7a400-d518-11ea-9565-de1f09f02685.png">
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89143381-63e36600-d518-11ea-801b-8ed27fa77b9d.png">
 
