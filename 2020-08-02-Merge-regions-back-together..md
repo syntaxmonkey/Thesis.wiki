@@ -43,3 +43,7 @@ There are still some outstanding issues:
 2. The density of the lines is quite high.  We need to perform some level of line culling.
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89144870-f6860400-d51c-11ea-863f-0801147914b1.png">
+
+## Fixing the overlap
+
+
