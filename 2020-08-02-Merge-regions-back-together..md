@@ -51,3 +51,11 @@ There are still some outstanding issues:
 
 If we change the scale to 85%, we produce the following:
 <img width="1577" alt="image" src="https://user-images.githubusercontent.com/18120151/89145738-b70ce700-d51f-11ea-9906-3d1ffbebf783.png">
+
+
+TODO:
+1. Crop the contour lines before merging.
+2. Try other images.
+3. Overlay the contour lines on the SLIC regions.
+4. Colour the SLIC regions based on average intensity of each region.  The intensity should be the greyscale intensity.
+5. Cull the contour lines based on line density.  Determine the distance between the contour lines based on an average distance between multiple points along each line.
