@@ -62,4 +62,10 @@ TODO:
 
 ## Crop the contour lines
 
+We'll obtain the pixels for each region.
+We will perform the cropping based on the raster.
+We will shift the coordinates of the contour lines to the coordinate system of the raster.  If the corresponding pixel in the raster is enabled, then we keep the line point.  Otherwise, we discard the line point.
+
+Here are the results for region 11.
+
 
