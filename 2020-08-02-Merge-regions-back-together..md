@@ -59,3 +59,7 @@ TODO:
 3. Overlay the contour lines on the SLIC regions.
 4. Colour the SLIC regions based on average intensity of each region.  The intensity should be the greyscale intensity.
 5. Cull the contour lines based on line density.  Determine the distance between the contour lines based on an average distance between multiple points along each line.
+
+## Crop the contour lines
+
+
