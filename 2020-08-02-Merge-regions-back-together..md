@@ -67,11 +67,11 @@ We will perform the cropping based on the raster.
 We will shift the coordinates of the contour lines to the coordinate system of the raster.  If the corresponding pixel in the raster is enabled, then we keep the line point.  Otherwise, we discard the line point.
 
 Here are the results for region 11.  The first image are the generated contours.
-<img width="838" alt="image" src="https://user-images.githubusercontent.com/18120151/89368810-683f8880-d6aa-11ea-804b-8d2e3cb9e8dc.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/89368810-683f8880-d6aa-11ea-804b-8d2e3cb9e8dc.png">
 
 The cropped contour lines.
-<img width="836" alt="image" src="https://user-images.githubusercontent.com/18120151/89368827-72618700-d6aa-11ea-9f95-2bc3528b19ab.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/89368827-72618700-d6aa-11ea-9f95-2bc3528b19ab.png">
 
 This raster was used for cropping.
-<img width="844" alt="image" src="https://user-images.githubusercontent.com/18120151/89368867-945b0980-d6aa-11ea-9a0f-dda0fb7539bf.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/89368867-945b0980-d6aa-11ea-9a0f-dda0fb7539bf.png">
 
