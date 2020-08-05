@@ -72,4 +72,6 @@ Here are the results for region 11.  The first image are the generated contours.
 The cropped contour lines.
 <img width="836" alt="image" src="https://user-images.githubusercontent.com/18120151/89368827-72618700-d6aa-11ea-9f95-2bc3528b19ab.png">
 
+This raster was used for cropping.
+<img width="844" alt="image" src="https://user-images.githubusercontent.com/18120151/89368867-945b0980-d6aa-11ea-9a0f-dda0fb7539bf.png">
 
