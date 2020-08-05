@@ -75,3 +75,5 @@ The cropped contour lines.
 This raster was used for cropping.
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/89368867-945b0980-d6aa-11ea-9a0f-dda0fb7539bf.png">
 
+The resulting merged regions after cropping.
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89369074-1814f600-d6ab-11ea-903f-9c107a38b575.png">
