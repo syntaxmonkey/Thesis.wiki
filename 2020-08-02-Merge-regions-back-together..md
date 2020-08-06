@@ -85,3 +85,4 @@ The raster for the SLIC regions is already being processed.  It is false colour 
 `raster[i][j] = (regionLabel * 234867)%256`
 
 We can convert the image to greyscale and calculate the average intensity for each region.
+
