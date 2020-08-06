@@ -77,3 +77,11 @@ This raster was used for cropping.
 
 The resulting merged regions after cropping.
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89369074-1814f600-d6ab-11ea-903f-9c107a38b575.png">
+
+## Convert the region raster to greyscale
+
+The raster for the SLIC regions is already being processed.  It is false colour based on the the regionlabel.
+
+`raster[i][j] = (regionLabel * 234867)%256`
+
+We can convert the image to greyscale and calculate the average intensity for each region.
