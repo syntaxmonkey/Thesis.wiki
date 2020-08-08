@@ -94,4 +94,5 @@ We can convert the image to greyscale and calculate the average intensity for ea
 - Plot the contour lines onto the finished image.
 Can now draw contour lines onto SLIC regions for diagnostic purposes.
 
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89698651-52bba000-d8f0-11ea-926a-d86af4c676d5.png">
 
