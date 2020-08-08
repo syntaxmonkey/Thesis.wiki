@@ -109,3 +109,4 @@ We can now cull the lines by only drawing every X lines.  Here is a sample where
 - We can also cull based on the average distance between the lines.  We average out the distance between the respective end points and the center point.  If this average distance is greater than the radius * factor, then we draw the line.  Otherwise we skip it.  We continue to the next line and check the average distance against the last line drawn.
 
 Here we use a factor of 3.
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89704805-38e88000-d925-11ea-8b93-d88c06a23f18.png">
