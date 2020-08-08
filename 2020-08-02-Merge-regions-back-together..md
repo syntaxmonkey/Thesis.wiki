@@ -114,6 +114,12 @@ Here we use a factor of 3.
 This uses a factor of 2.
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89704818-5fa6b680-d925-11ea-82ca-292057bafa32.png">
 
+### Finding the "Distance" between lines
+
+We were using the average distance between the lines.  However, if we check the distance of the middle points of the lines, the resulting distances between the lines is more consistent.
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89716842-8fce7380-d97e-11ea-9b33-dc16b2cafa42.png">
+
 
 TODO:
 1. Draw lines that are not perfectly vertical.
