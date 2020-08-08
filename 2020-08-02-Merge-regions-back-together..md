@@ -116,7 +116,9 @@ This uses a factor of 2.
 
 ### Finding the "Distance" between lines
 
-We were using the average distance between the lines.  However, if we check the distance of the middle points of the lines, the resulting distances between the lines is more consistent.  Comparing the two images below, 3 point distance average vs middle point distance, the middle point distance check seems to produce more consistent line spacing most of the time.  
+We were using the average distance between the lines.  However, if we check the distance of the middle points of the lines, the resulting distances between the lines is more consistent.  Comparing the two images below, 3 point distance average vs middle point distance, the middle point distance check seems to produce more consistent line spacing most of the time.  In some cases, where the lines have significantly differing number of points or where the middle point in the lines are not aligned, the middle point distance check doesn't work as well.
+
+However, for the 3 point distance average, curved lines that diverge at the ends are actually placed too close together.
 
 3 point distance average between lines
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89717222-454ef600-d982-11ea-8dfd-1fbaa6b6e1c3.png">
