@@ -54,11 +54,11 @@ If we change the scale to 85%, we produce the following:
 
 
 TODO:
-1. Crop the contour lines before merging.
+1. Crop the contour lines before merging.  **done**
 2. Try other images.
-3. Overlay the contour lines on the SLIC regions.
-4. Colour the SLIC regions based on average intensity of each region.  The intensity should be the greyscale intensity.
-5. Cull the contour lines based on line density.  Determine the distance between the contour lines based on an average distance between multiple points along each line.
+3. Overlay the contour lines on the SLIC regions.  **done**
+4. Colour the SLIC regions based on average intensity of each region.  The intensity should be the greyscale intensity. **done**
+5. Cull the contour lines based on line density.  Determine the distance between the contour lines based on an average distance between multiple points along each line. **done**
 
 ## Crop the contour lines
 
@@ -113,3 +113,8 @@ Here we use a factor of 3.
 
 This uses a factor of 2.
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89704818-5fa6b680-d925-11ea-82ca-292057bafa32.png">
+
+
+TODO:
+1. Draw lines that are not perfectly vertical.
+2. Draw cross hatching.
