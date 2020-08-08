@@ -105,3 +105,7 @@ Plotting all the regions back, we get the following:
 
 We can now cull the lines by only drawing every X lines.  Here is a sample where we only draw every third line.
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89703628-611eb180-d91a-11ea-8007-7250245a3651.png">
+
+- We can also cull based on the average distance between the lines.  We average out the distance between the respective end points and the center point.  If this average distance is greater than the radius * factor, then we draw the line.  Otherwise we skip it.  We continue to the next line and check the average distance against the last line drawn.
+
+Here we use a factor of 3.
