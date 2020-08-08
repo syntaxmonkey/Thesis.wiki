@@ -103,5 +103,4 @@ Plotting all the regions back, we get the following:
 
 - Sort the exterior points when they are generated.
 
-
-- 
+We can now cull the lines by only drawing every X lines.  Here is a sample where we only draw every third line.
