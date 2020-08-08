@@ -133,11 +133,11 @@ The problem with using the middle point distance is that we cannot reliably dete
 - May be able to use scipy.spatial package to calculate the distances: https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.cdist.html
 - Can then find the points that are closest: https://thispointer.com/numpy-amin-find-minimum-value-in-numpy-array-and-its-index/
 
-Implemented Closest Point pairs.  However, the spacing is unexpected.  Here is a screen shot of some lines when factor is 3.  The green dots indicate the starting line point while the red dot is the second line dot.  The distance between the green dot and the red dot is the shortest distance between the two lines.
+Implemented Closest Point pairs.  However, the spacing is unexpected.  Here is a screen shot of some lines when factor is 3.  The green dots indicate the starting line point while the red dot is the second line dot.  The distance between the green dot and the red dot is the shortest distance between the two lines.  Perhaps we can limit the distance check to the center of the lines instead of comparing all points along the lines.
 
+<img width="532" alt="image" src="https://user-images.githubusercontent.com/18120151/89718936-4e938f00-d991-11ea-82f4-7e7337826e1d.png">
 
-
-
+Implement Closest Point Pairs, but only consider the points closer to the middle?
 
 
 TODO:
