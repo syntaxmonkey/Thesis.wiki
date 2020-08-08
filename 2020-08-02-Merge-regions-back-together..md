@@ -126,6 +126,15 @@ However, for the 3 point distance average, curved lines that diverge at the ends
 Middle point distance between lines
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89717263-9e1e8e80-d982-11ea-8cf6-2905f1ea0ff1.png">
 
+### Could we implement the closest pair of points algorithm?
+
+The problem with using the middle point distance is that we cannot reliably determine the middle of the line based on the line point indeces.  Instead, we could potentially implement "Closest pair of points" algorithm to determine the minimum distance between the lines: https://en.wikipedia.org/wiki/Closest_pair_of_points_problem.
+
+- May be able to use scipy.spatial package to calculate the distances: https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.cdist.html
+
+
+
+
 
 TODO:
 1. Draw lines that are not perfectly vertical.
