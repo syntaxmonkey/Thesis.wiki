@@ -98,3 +98,6 @@ Can now draw contour lines onto SLIC regions for diagnostic purposes.
 
 Plotting all the regions back, we get the following:
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89698938-ecd01800-d8f1-11ea-9c76-d41106e4dca0.png">
+
+## Cull contour lines based on intensity of the region.
+
