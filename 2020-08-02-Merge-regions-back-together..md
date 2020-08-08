@@ -110,3 +110,6 @@ We can now cull the lines by only drawing every X lines.  Here is a sample where
 
 Here we use a factor of 3.
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89704805-38e88000-d925-11ea-8b93-d88c06a23f18.png">
+
+This uses a factor of 2.
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89704818-5fa6b680-d925-11ea-82ca-292057bafa32.png">
