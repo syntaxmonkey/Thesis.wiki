@@ -101,7 +101,7 @@ Plotting all the regions back, we get the following:
 
 ## Cull contour lines based on intensity of the region.
 
-- Sort the line points based the upper most point in the line.  Perform the sorting when the straight lines are drawn.
+- Sort the exterior points when they are generated.
 
 
 - 
