@@ -151,17 +151,24 @@ TODO:
 Here are some images of different angles and their respective transformation.
 
 15 degree angle
+
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722733-23259a00-d9bb-11ea-9248-0a179aa0fca4.png">
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722802-ee661280-d9bb-11ea-9613-c5cd72e02810.png">
 
 40 degree angle
+
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722744-39335a80-d9bb-11ea-86db-d0758b368bc7.png">
+
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722798-df7f6000-d9bb-11ea-80d7-6a6e73d7c70b.png">
 
 90 degree angle
+
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722749-4d775780-d9bb-11ea-8839-1f0f7d8aa62f.png">
+
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722780-b8c12980-d9bb-11ea-994a-f24cbe5802c4.png">
 
 125 degree angle
+
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722764-9202f300-d9bb-11ea-9038-dfe135987b6c.png">
+
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722770-a646f000-d9bb-11ea-90f1-c1db1a8703ad.png">
