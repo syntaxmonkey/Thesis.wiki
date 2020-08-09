@@ -145,3 +145,7 @@ However, most of the regions that have relatively regular lines, the spacing is 
 TODO:
 1. Draw lines that are not perfectly vertical.
 2. Draw cross hatching.
+
+## Can now draw lines at an angle
+
+Image with angle = 15 degrees.
