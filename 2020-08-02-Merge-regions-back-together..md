@@ -172,3 +172,13 @@ Here are some images of different angles and their respective transformation.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722764-9202f300-d9bb-11ea-9038-dfe135987b6c.png">
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722770-a646f000-d9bb-11ea-90f1-c1db1a8703ad.png">
+
+
+## Create cross hatch
+
+We are able to draw the cross hatch on the flatted mesh.  However, we overwrite the line information each time we call drawLine.  Need to change the code so we merge the lines.
+
+Cross hatching now works.
+
+
+- Are there any other concerns?  For example, determining which lines to cull.
