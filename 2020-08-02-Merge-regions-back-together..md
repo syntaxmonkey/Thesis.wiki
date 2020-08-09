@@ -180,5 +180,12 @@ We are able to draw the cross hatch on the flatted mesh.  However, we overwrite 
 
 Cross hatching now works.
 
+Example of cross hatch using 0 degrees and 90 degrees
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89723277-19ebfb80-d9c2-11ea-8375-403f84e88b23.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89723282-207a7300-d9c2-11ea-9849-a885ee610c10.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89723291-3e47d800-d9c2-11ea-8e1a-12ff9ec7263e.png">
 
 - Are there any other concerns?  For example, determining which lines to cull.
