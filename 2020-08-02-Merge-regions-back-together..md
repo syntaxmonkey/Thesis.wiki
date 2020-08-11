@@ -135,7 +135,7 @@ The problem with using the middle point distance is that we cannot reliably dete
 
 Implemented Closest Point pairs.  However, the spacing is unexpected.  Here is a screen shot of some lines when factor is 3.  The green dots indicate the starting line point while the red dot is the second line dot.  The distance between the green dot and the red dot is the shortest distance between the two lines.  In some cases where the points along one side of the line are closer together while the other end of the lines are further apart, we have a lot of culling and the lines are actually quite far apart.
 
-<img width="532" alt="image" src="https://user-images.githubusercontent.com/18120151/89718936-4e938f00-d991-11ea-82f4-7e7337826e1d.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89718936-4e938f00-d991-11ea-82f4-7e7337826e1d.png">
 
 However, most of the regions that have relatively regular lines, the spacing is quite consistent.
 
@@ -152,12 +152,12 @@ Here are some images of different angles and their respective transformation.
 
 15 degree angle
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722733-23259a00-d9bb-11ea-9248-0a179aa0fca4.png">
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722802-ee661280-d9bb-11ea-9613-c5cd72e02810.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89722733-23259a00-d9bb-11ea-9248-0a179aa0fca4.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89722802-ee661280-d9bb-11ea-9613-c5cd72e02810.png">
 
 40 degree angle
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722744-39335a80-d9bb-11ea-86db-d0758b368bc7.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89722744-39335a80-d9bb-11ea-86db-d0758b368bc7.png">
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/89722798-df7f6000-d9bb-11ea-80d7-6a6e73d7c70b.png">
 
