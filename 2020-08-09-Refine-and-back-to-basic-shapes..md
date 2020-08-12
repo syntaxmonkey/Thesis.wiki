@@ -11,7 +11,9 @@ We will also experiment with the following parameters:
 
 We currently calculate the greyscale intensity for regions in range [0...1].  Darker regions are toward 0 while lighter regions are toward 1.
 
-We can now control the line density base on the intensity of the region.  
+We can now control the line density base on the intensity of the region, however, it is still not perfect.
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/89973174-b239e880-dc2d-11ea-86ea-9d580a18409e.png">
 
 
 
