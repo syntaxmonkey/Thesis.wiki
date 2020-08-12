@@ -41,9 +41,10 @@ Implemented this feature.  We now set the region target pixel count.  The tool d
 
 Based on a simple square, we can do some etching.  Unfortunately, the white regions should ideally be blank.  We can improve this behaviour.
 
-<img width="238" alt="image" src="https://user-images.githubusercontent.com/18120151/89975065-c2a09200-dc32-11ea-97bf-3b83a0f4af32.png">
 
-<img width="570" alt="image" src="https://user-images.githubusercontent.com/18120151/89975078-cf24ea80-dc32-11ea-905a-b35af51d0dbb.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/89975285-60945c80-dc33-11ea-85e6-c1d9b706007e.png">
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/89975078-cf24ea80-dc32-11ea-905a-b35af51d0dbb.png">
 
 
 
