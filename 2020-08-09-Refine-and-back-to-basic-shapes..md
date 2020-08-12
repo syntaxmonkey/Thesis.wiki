@@ -20,4 +20,5 @@ Currently we don't have a logical approach to the number of regions.  One approa
 3. 600
 4. 500
 5. 400
+6. 300
 
