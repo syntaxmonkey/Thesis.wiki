@@ -7,9 +7,9 @@ We will also experiment with the following parameters:
 2. Try controlling the angle of the lines based on the distribution of triangles in the flattened mesh.
 3. Control the density of lines in a region based on the greyscale intensity of the region.
 4. Try some other basic images
-4.1. Basic square
-4.2. Basic letter
-4.3. More complex simple shapes
+> 1. Basic square
+> 2. Basic letter
+> 3. More complex simple shapes
 
 ## Controlling line density based on the region intensity
 
