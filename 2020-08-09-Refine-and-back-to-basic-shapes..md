@@ -7,3 +7,17 @@ We will also experiment with the following parameters:
 2. Try controlling the angle of the lines based on the distribution of triangles in the flattened mesh.
 3. Control the density of lines in a region based on the greyscale intensity of the region.
 
+## Controlling line density based on the region intensity
+
+We currently calculate the greyscale intensity for regions in range [0...1].  Darker regions are toward 0 while lighter regions are toward 1.
+
+
+## Set the intended region count dynamically
+
+Currently we don't have a logical approach to the number of regions.  One approach is to target the number of pixels in each region.  Some values to try:
+1. 800
+2. 700
+3. 600
+4. 500
+5. 400
+
