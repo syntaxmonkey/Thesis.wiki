@@ -22,3 +22,4 @@ Currently we don't have a logical approach to the number of regions.  One approa
 5. 400
 6. 300
 
+Implemented this feature.  We now set the region target pixel count.  The tool dynamically calculates the number of regions.
