@@ -50,9 +50,9 @@ Based on a simple square, we can do some etching.  Unfortunately, the white regi
 ## Output the generated images to file.
 
 The output filename should match the following format:
-1. <filename>_<numberOfRegions>_<targetRegionPixels>_WithSLIC
-2. <filename>_numberOfRegions_<targetRegionPixels>_NoSLIC
-3. <filename>_numberOfRegions_<targetRegionPixels>_GreyscaleSLIC
+1. [filename]_[numberOfRegions]_[targetRegionPixels]_WithSLIC
+2. [filename]_[numberOfRegions]_[targetRegionPixels]_NoSLIC
+3. [filename]_[numberOfRegions]_[targetRegionPixels]_GreyscaleSLIC
 
 
 
