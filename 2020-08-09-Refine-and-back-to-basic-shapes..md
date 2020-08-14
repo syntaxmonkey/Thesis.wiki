@@ -54,6 +54,9 @@ The output filename should match the following format:
 2. [filename]_[numberOfRegions]_[targetRegionPixels]_NoSLIC
 3. [filename]_[numberOfRegions]_[targetRegionPixels]_GreyscaleSLIC
 
+Instead of specifying the number of pixels per region, we specify the percent of X, Y values.  The targetRegion = X * percent * Y * percent.
+
+Updated tool to run through each image with multiple target percent values: 0.05, 0.1, 0.15, and 0.2.
 
 
 
