@@ -47,4 +47,13 @@ Based on a simple square, we can do some etching.  Unfortunately, the white regi
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/89975078-cf24ea80-dc32-11ea-905a-b35af51d0dbb.png">
 
 
+## Output the generated images to file.
+
+The output filename should match the following format:
+<filename>_numberOfRegions_WithSLIC
+<filename>_numberOfRegions_NoSLIC
+<filename>_numberOfRegions_GreyscaleSLIC
+
+
+
 
