@@ -78,14 +78,5 @@ When we save the merged image to file, the saved content only contains x-axis an
 Adding naming convention to the contour image: _**Merged Image - [filename] - Segments: [segment count] - regionPixels: [region Pixel Count]**_
 
 
-# Adding orientation to the regions
-
-Currently, the orientation of the contour lines are random. Options:
-1. Set orientation based on the intensity.
-2. Set orientation based on x, y coordinates of the region.
-3. Set orientation based on the triangle distribution in the flattened mesh.
-
-
-
 
 
