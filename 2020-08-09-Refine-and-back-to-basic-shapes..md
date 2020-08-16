@@ -73,7 +73,9 @@ We generate many images using test target pixel counts: 25, 50, 100, 200, 400, 8
 
 When we save the merged image to file, the saved content only contains x-axis and y-axis that is sufficiently large that it contains all non-zero content.  We need to manually set the axis values so that the merged image is the same size as the original image.
 
+## Add label to image files
 
+Adding naming convention to the contour image: _**Merged Image - <filename> - Segments: <segment count> - regionPixels: <region Pixel Count>**_
 
 
 # Adding orientation to the regions
