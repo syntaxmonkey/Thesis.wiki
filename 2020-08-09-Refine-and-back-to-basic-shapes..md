@@ -59,6 +59,16 @@ Instead of specifying the number of pixels per region, we specify the percent of
 Updated tool to run through each image with multiple target percent values: 0.05, 0.1, 0.15, and 0.2.
 
 
+## Add logic to allow blank regions
+
+In the current implementation, we draw lines in a region based on the intensity of the region.  However, this still allows for regions that have intensity of 255 still have minor marks.  These minor marks make it appear the blank regions still have content.
+
+Added logic that checks the intensity of the region.  If the region intensity is above 250, then we skip drawing any lines in the region.
+
+## Generate many sample images
+
+We generate many images using test target pixel counts: 25, 50, 100, 200, 400, 800, and 1600 pixels.
+
 
 
 
