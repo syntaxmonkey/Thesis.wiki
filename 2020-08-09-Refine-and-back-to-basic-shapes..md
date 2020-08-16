@@ -69,7 +69,16 @@ Added logic that checks the intensity of the region.  If the region intensity is
 
 We generate many images using test target pixel counts: 25, 50, 100, 200, 400, 800, and 1600 pixels.
 
+## Need to set the output image vertices to appropriate size
 
+When we save the merged image to file, the saved content only contains x-axis and y-axis that is sufficiently large that it contains all non-zero content.  We need to manually set the axis values so that the merged image is the same size as the original image.
+
+
+
+
+# Adding orientation to the regions
+
+Currently, the orientation of the contour lines are random.  
 
 
 
