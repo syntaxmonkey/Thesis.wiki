@@ -75,7 +75,7 @@ When we save the merged image to file, the saved content only contains x-axis an
 
 ## Add label to image files
 
-Adding naming convention to the contour image: _**Merged Image - <filename> - Segments: <segment count> - regionPixels: <region Pixel Count>**_
+Adding naming convention to the contour image: _**Merged Image - [filename] - Segments: [segment count] - regionPixels: [region Pixel Count]**_
 
 
 # Adding orientation to the regions
