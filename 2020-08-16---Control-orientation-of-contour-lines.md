@@ -37,7 +37,7 @@ TODO:
 
 ## Distance raster
 
-We can now generate a distance raster based on the region raster.
+We can now generate a distance raster based on the region raster.  The distance raster will now be used to determine which points are close enough to an edge for potential merging with other regions.  We will also use the distance raster as the basis for region adjacency graph.
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/18120151/90712791-c905be00-e271-11ea-94be-139985c94e94.png">
 
