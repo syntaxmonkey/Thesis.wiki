@@ -33,3 +33,12 @@ TODO:
 1. Create distance metric for each region.
 2. Find the pixels that are within 2 pixels of the edge.  We will utilize chessboard metric instead of taxicab metric.  https://stackoverflow.com/questions/40492159/find-distance-from-the-edge-of-a-numpy-array.
 3. Find the 
+
+
+## Distance raster
+
+We can now generate a distance raster.
+
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/18120151/90712791-c905be00-e271-11ea-94be-139985c94e94.png">
+
+<img width="465" alt="image" src="https://user-images.githubusercontent.com/18120151/90712800-cefb9f00-e271-11ea-81ff-25e5a879fd2a.png">
