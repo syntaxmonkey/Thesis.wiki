@@ -37,7 +37,7 @@ TODO:
 
 ## Distance raster
 
-We can now generate a distance raster.
+We can now generate a distance raster based on the region raster.
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/18120151/90712791-c905be00-e271-11ea-94be-139985c94e94.png">
 
