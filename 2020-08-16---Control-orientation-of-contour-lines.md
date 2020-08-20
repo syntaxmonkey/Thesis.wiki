@@ -12,7 +12,7 @@ Could we utilize this mode to produce better segmentation?  https://www.epfl.ch/
 
 ## Results of SLIC0
 
-SLIC0 tends to make the regions more normal in shape.  The first image is without SLIC0 while the second impact is with SLIC0.
+SLIC0 tends to make the regions more normal in shape.  The first image is without SLIC0 while the second impact is with SLIC0.  We tend to lose some shape information.
 
 <figure>
 <img width="577" alt="image" src="https://user-images.githubusercontent.com/18120151/90708552-13823d00-e268-11ea-8f01-f86cfb73127d.png">
