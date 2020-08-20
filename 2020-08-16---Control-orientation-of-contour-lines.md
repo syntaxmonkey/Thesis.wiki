@@ -10,3 +10,4 @@ Currently, the orientation of the contour lines are random. Options:
 
 Could we utilize this mode to produce better segmentation?  https://www.epfl.ch/labs/ivrl/research/slic-superpixels/#SLICO
 
+## Results of SLIC0
