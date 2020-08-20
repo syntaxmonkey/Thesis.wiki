@@ -24,3 +24,12 @@ SLIC0 tends to make the regions more normal in shape.  The first image is withou
 <img width="568" alt="image" src="https://user-images.githubusercontent.com/18120151/90708505-fa798c00-e267-11ea-96d2-c27285598eef.png">
 <figcaption>With SLIC0</figcaption>
 </figure>
+
+
+# Line continuity between regions
+
+We are going to try to add line continuity between regions.  
+TODO:
+1. Create distance metric for each region.
+2. Find the pixels that are within 2 pixels of the edge.  We will utilize chessboard metric instead of taxicab metric.  https://stackoverflow.com/questions/40492159/find-distance-from-the-edge-of-a-numpy-array.
+3. Find the 
