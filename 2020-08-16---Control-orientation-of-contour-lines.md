@@ -42,3 +42,7 @@ We can now generate a distance raster based on the region raster.  The distance 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/18120151/90712791-c905be00-e271-11ea-94be-139985c94e94.png">
 
 <img width="465" alt="image" src="https://user-images.githubusercontent.com/18120151/90712800-cefb9f00-e271-11ea-81ff-25e5a879fd2a.png">
+
+TODO:
+1. Based on the Distance raster, we need to detect which lines are in the edge.
+2. 
