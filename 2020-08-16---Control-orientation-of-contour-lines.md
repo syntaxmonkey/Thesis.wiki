@@ -52,6 +52,7 @@ We also crop the contour lines based on the region raster.
 When we draw the contour lines, we adjust for relative location.
 
 We can calculate the topLeftTarget and bottomRightTarget with 
+
 		`regionCoordinates = regionMap.get( index  )`
 		`topLeftTarget, bottomRightTarget = SLIC.calculateTopLeft( regionCoordinates )`
 
