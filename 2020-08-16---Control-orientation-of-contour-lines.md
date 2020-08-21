@@ -45,4 +45,7 @@ We can now generate a distance raster based on the region raster.  The distance 
 
 TODO:
 1. Based on the Distance raster, we need to detect which lines are in the edge.
-2. 
+2. We can check the distance between points from each region.  However, we would need to constant perform transformations.  Is there an alternative?
+
+
+
