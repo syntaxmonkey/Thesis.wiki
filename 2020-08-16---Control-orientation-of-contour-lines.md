@@ -47,5 +47,9 @@ TODO:
 1. Based on the Distance raster, we need to detect which lines are in the edge.
 2. We can check the distance between points from each region.  However, we would need to constant perform transformations.  Is there an alternative?
 
+We also crop the contour lines based on the region raster.
+
+When we draw the contour lines, we adjust for relative location.
+
 
 
