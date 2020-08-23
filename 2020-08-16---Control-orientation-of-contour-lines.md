@@ -61,3 +61,11 @@ We can calculate the topLeftTarget and bottomRightTarget with
 
 Can now find and plot the points that exist on the edge pixels.
 
+For diagnostic purposes, we mark the edge points with a green 'x'.  Here is a rendered region with the highlighted edge points.
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/90970082-357cf900-e4ce-11ea-8e4c-e155099264c5.png">
+
+This is a close of the region providing a better view of the edge points.
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/90970093-47f73280-e4ce-11ea-913d-5a37591d0c75.png">
+
+
+
