@@ -56,3 +56,8 @@ We can calculate the topLeftTarget and bottomRightTarget with
 `regionCoordinates = regionMap.get( index  )`
 
 `topLeftTarget, bottomRightTarget = SLIC.calculateTopLeft( regionCoordinates )`
+
+# Finding points on the region edge pixels
+
+Can now find and plot the points that exist on the edge pixels.
+
