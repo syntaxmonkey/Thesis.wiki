@@ -25,3 +25,21 @@ One option for improve the appearance of the line is to remove the end points fr
 This approach requires the two lines to have at least 3 points.
 
 
+# Control angle of lines
+
+We can now control the general angle of the lines in the original mesh regions.  Here are a few images 
+
+0 degrees
+
+<img width="830" alt="image" src="https://user-images.githubusercontent.com/18120151/91253679-63607880-e72e-11ea-99e5-86e2e1799518.png">
+<img width="819" alt="image" src="https://user-images.githubusercontent.com/18120151/91253685-69565980-e72e-11ea-915f-fe8a5dcb71e2.png">
+
+
+45 degrees
+
+<img width="843" alt="image" src="https://user-images.githubusercontent.com/18120151/91253558-18defc00-e72e-11ea-9a59-793537f15229.png">
+<img width="838" alt="image" src="https://user-images.githubusercontent.com/18120151/91253585-2a280880-e72e-11ea-829d-2f695a64089f.png">
+
+
+
+
