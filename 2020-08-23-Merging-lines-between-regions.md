@@ -27,7 +27,7 @@ This approach requires the two lines to have at least 3 points.
 
 # Control angle of lines
 
-We can now control the general angle of the lines in the original mesh regions.  Here are a few images 
+We can now control the general angle of the lines in the original mesh regions.  Because there are contours in the regions, the contour lines are not going to follow the intended angle directly.  Here are a few images 
 
 0 degrees
 
