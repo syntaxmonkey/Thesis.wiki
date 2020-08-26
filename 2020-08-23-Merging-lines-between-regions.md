@@ -41,5 +41,8 @@ We can now control the general angle of the lines in the original mesh regions. 
 <img width="838" alt="image" src="https://user-images.githubusercontent.com/18120151/91253585-2a280880-e72e-11ea-829d-2f695a64089f.png">
 
 
+## Implement angle based on region intensity
 
+<img width="828" alt="image" src="https://user-images.githubusercontent.com/18120151/91254774-39f51c00-e731-11ea-8809-0fe13c243fab.png">
+<img width="813" alt="image" src="https://user-images.githubusercontent.com/18120151/91254806-4bd6bf00-e731-11ea-9620-163451da322a.png">
 
