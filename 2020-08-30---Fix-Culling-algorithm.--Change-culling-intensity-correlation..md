@@ -25,6 +25,9 @@ We can utilize other transformations.  In the image below, we implement an expon
 
 Currently, regardless of the intensity of the region, we always draw the first line.  As a result, even a region with maximum intensity will have a line.
 
-To counteract this behaviour, we have added an intensity threshold check.  If the region threshold is above value K, we will skip drawing lines in that region.
+To counteract this behaviour, we have added an intensity threshold check.  If the region threshold is above value K, we will skip drawing lines in that region.  The first image used the old algorithm while the second image allows blank regions.  This is another behaviour we can control.  I'm not entirely sure we want the blank region to always be true.
 
+![image](https://user-images.githubusercontent.com/18120151/91747040-8904dc00-eb8b-11ea-92fd-2fb193fa9ea1.png)
+
+![image](https://user-images.githubusercontent.com/18120151/91747058-8efabd00-eb8b-11ea-9f83-ff5a5c0916ff.png)
 
