@@ -13,3 +13,10 @@ We fix this by sorting the external vertices in a sequential order traversing th
 
 The line density was inversely correlated with the region intensity.  Regions with high intensity, toward 255, will have lower line density while regions with lower intensity, will have high line density.  Unfortunately, the linear transformation does not sufficiently reduce the line density in high intensity regions.
 
+<img width="867" alt="image" src="https://user-images.githubusercontent.com/18120151/91673379-d9375c00-eb01-11ea-85bf-7ad7b8ad076e.png">
+
+We can utilize other transformations.  In the image below, we implement an exponential transformation for line distance based on region intensity.  As a result, regions with high intensity have significantly lower line density.
+
+<img width="882" alt="image" src="https://user-images.githubusercontent.com/18120151/91673387-e2c0c400-eb01-11ea-9e08-6aebbc1b01ba.png">
+
+
