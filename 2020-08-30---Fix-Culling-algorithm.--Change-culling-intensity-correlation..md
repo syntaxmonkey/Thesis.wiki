@@ -8,3 +8,8 @@ We fix this by sorting the external vertices in a sequential order traversing th
 
 <img width="868" alt="image" src="https://user-images.githubusercontent.com/18120151/91673190-e56ee980-eb00-11ea-8587-d4a114767a46.png">
 
+
+# Change line density correlation algorithm
+
+The line density was inversely correlated with the region intensity.  Regions with high intensity, toward 255, will have lower line density while regions with lower intensity, will have high line density.  Unfortunately, the linear transformation does not sufficiently reduce the line density in high intensity regions.
+
