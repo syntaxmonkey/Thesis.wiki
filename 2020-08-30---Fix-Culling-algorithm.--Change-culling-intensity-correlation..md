@@ -20,3 +20,11 @@ We can utilize other transformations.  In the image below, we implement an expon
 <img width="882" alt="image" src="https://user-images.githubusercontent.com/18120151/91673387-e2c0c400-eb01-11ea-9e08-6aebbc1b01ba.png">
 
 
+
+## Allow blank regions
+
+Currently, regardless of the intensity of the region, we always draw the first line.  As a result, even a region with maximum intensity will have a line.
+
+To counteract this behaviour, we have added an intensity threshold check.  If the region threshold is above value K, we will skip drawing lines in that region.
+
+
