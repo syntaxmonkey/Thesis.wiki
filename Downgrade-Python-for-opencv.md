@@ -7,3 +7,5 @@ Also try:
 
 `conda uninstall opencv`
 `conda install -c https://conda.binstar.org/menpo opencv`
+
+
