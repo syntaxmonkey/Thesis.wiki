@@ -2,3 +2,8 @@ Ran into a problem when attempting to install opencv.  One of the solutions spec
 
 `conda install python=3.5`
 `conda install -c menpo opencv3`
+
+Also try:
+
+`conda uninstall opencv`
+`conda install -c https://conda.binstar.org/menpo opencv`
