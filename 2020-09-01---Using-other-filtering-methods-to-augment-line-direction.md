@@ -4,3 +4,8 @@ This example has an interesting example.  They create gradients and generate an 
 
 
 https://scikit-image.org/docs/dev/auto_examples/features_detection/plot_hog.html#sphx-glr-auto-examples-features-detection-plot-hog-py
+
+
+# Try using OpenCV implementation of Structure Tensor:
+
+https://www.ccoderun.ca/programming/doxygen/opencv/tutorial_anisotropic_image_segmentation_by_a_gst.html
