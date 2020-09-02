@@ -25,6 +25,8 @@ Try #3
 
 `conda install -c conda-forge scikit-image`
 
+`conda install -c conda-forge matplotlib`
+
 To utilize the ENV: conda activate opencvenv.
 
 Environment location: /Users/hengsun/anaconda3/envs/opencvenv.
