@@ -23,6 +23,8 @@ Try #3
 
 `conda install pillow`
 
+`conda install -c conda-forge scikit-image`
+
 To utilize the ENV: conda activate opencvenv.
 
 Environment location: /Users/hengsun/anaconda3/envs/opencvenv.
