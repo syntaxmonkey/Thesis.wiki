@@ -9,3 +9,8 @@ https://scikit-image.org/docs/dev/auto_examples/features_detection/plot_hog.html
 # Try using OpenCV implementation of Structure Tensor:
 
 https://www.ccoderun.ca/programming/doxygen/opencv/tutorial_anisotropic_image_segmentation_by_a_gst.html
+
+Successfully get the method to run and able to test on our images.
+
+The method returns two matrices: coherency and orientation.  Not clear how to utilize the information in the matrices.  Do we simply average the pixel values across each mask region?
+
