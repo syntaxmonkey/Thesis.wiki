@@ -21,6 +21,7 @@ Try #3
 
 `conda install -c menpo opencv3`
 
+`conda install pillow`
 
 To utilize the ENV: conda activate opencvenv.
 
