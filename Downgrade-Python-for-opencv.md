@@ -22,6 +22,7 @@ Try #3
 `conda install -c menpo opencv3`
 
 
-To utilize the ENV: conda activate opencvenv
-Environment location: /Users/hengsun/anaconda3/envs/opencvenv
+To utilize the ENV: conda activate opencvenv.
+
+Environment location: /Users/hengsun/anaconda3/envs/opencvenv.
 
