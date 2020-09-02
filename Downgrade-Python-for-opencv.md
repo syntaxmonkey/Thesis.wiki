@@ -17,4 +17,9 @@ Try #3
 
 `activate opencvenv`
 
+`conda install numpy`
+
 `conda install -c menpo opencv3`
+
+
+
