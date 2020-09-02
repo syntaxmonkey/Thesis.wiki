@@ -27,6 +27,8 @@ Try #3
 
 `conda install -c conda-forge matplotlib`
 
+`conda install pandas`
+
 To utilize the ENV: conda activate opencvenv.
 
 Environment location: /Users/hengsun/anaconda3/envs/opencvenv.
