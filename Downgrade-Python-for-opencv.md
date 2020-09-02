@@ -3,9 +3,13 @@ Ran into a problem when attempting to install opencv.  One of the solutions spec
 `conda install python=3.5`
 `conda install -c menpo opencv3`
 
-Also try:
+Also try:  Seems to take a VERY long time.  Aborted after 12 hours.
 
 `conda uninstall opencv`
 `conda install -c https://conda.binstar.org/menpo opencv`
 
 
+Try #3
+`conda create -yn opencvenv python=3.5.2`
+`activate opencvenv`
+`conda install -c menpo opencv3`
