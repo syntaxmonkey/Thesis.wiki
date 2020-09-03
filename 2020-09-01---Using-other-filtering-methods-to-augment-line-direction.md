@@ -20,3 +20,7 @@ The method returns two matrices: coherency and orientation.  Not clear how to ut
 Not clear which components will produce the eigenvectors.
 
 https://stackoverflow.com/questions/23171991/what-does-eigen-value-of-structure-tensor-matrix-denote/23172317#23172317
+
+Another slide deck describing eigenvectors.
+
+https://courses.cs.washington.edu/courses/cse455/09wi/Lects/lect6.pdf
