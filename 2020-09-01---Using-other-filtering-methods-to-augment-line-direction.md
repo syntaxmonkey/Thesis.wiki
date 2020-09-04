@@ -29,3 +29,30 @@ https://courses.cs.washington.edu/courses/cse455/09wi/Lects/lect6.pdf
 More information on how to calculate the EigenVector: https://www.mathworks.com/matlabcentral/fileexchange/12362-structure-tensor-introduction-and-tutorial
 
 Additional reading on constructing the eigenvectors: https://machinelearningmastery.com/introduction-to-eigendecomposition-eigenvalues-and-eigenvectors/
+
+
+## Calculating the direction.
+
+[u,v]\begin{bmatrix}
+J11 & J12\\ 
+J12 & J22
+\end{bmatrix}
+\begin{bmatrix}
+u \\ v
+\end{bmatrix}
+
+\rightarrow 
+
+\begin{bmatrix}
+u*J11 + v*J12 & u*J12+v*J22
+\end{bmatrix}
+
+\begin{bmatrix}
+u \\ v
+\end{bmatrix}
+
+\rightarrow 
+
+\begin{bmatrix}
+u*(u*J11 + v*J12) & v*(u*J12+v*J22)
+\end{bmatrix}
