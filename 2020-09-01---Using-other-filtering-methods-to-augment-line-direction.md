@@ -32,7 +32,8 @@ Additional reading on constructing the eigenvectors: https://machinelearningmast
 
 
 ## Calculating the direction.
-
+Latex:
+-----------------------------
 [u,v]\begin{bmatrix}
 J11 & J12\\ 
 J12 & J22
@@ -56,3 +57,7 @@ u \\ v
 \begin{bmatrix}
 u*(u*J11 + v*J12) & v*(u*J12+v*J22)
 \end{bmatrix}
+-------------------------------------------
+
+
+
