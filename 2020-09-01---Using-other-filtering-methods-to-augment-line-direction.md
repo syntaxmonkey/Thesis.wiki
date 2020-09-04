@@ -32,32 +32,7 @@ Additional reading on constructing the eigenvectors: https://machinelearningmast
 
 
 ## Calculating the direction.
-Latex:
------------------------------
-[u,v]\begin{bmatrix}
-J11 & J12\\ 
-J12 & J22
-\end{bmatrix}
-\begin{bmatrix}
-u \\ v
-\end{bmatrix}
-
-\rightarrow 
-
-\begin{bmatrix}
-u*J11 + v*J12 & u*J12+v*J22
-\end{bmatrix}
-
-\begin{bmatrix}
-u \\ v
-\end{bmatrix}
-
-\rightarrow 
-
-\begin{bmatrix}
-u*(u*J11 + v*J12) & v*(u*J12+v*J22)
-\end{bmatrix}
--------------------------------------------
+<a href="https://www.codecogs.com/eqnedit.php?latex=\dpi{120}&space;[u,v]\begin{bmatrix}&space;J11&space;&&space;J12\\&space;J12&space;&&space;J22&space;\end{bmatrix}&space;\begin{bmatrix}&space;u&space;\\&space;v&space;\end{bmatrix}&space;\rightarrow&space;\begin{bmatrix}&space;u*J11&space;&plus;&space;v*J12&space;&&space;u*J12&plus;v*J22&space;\end{bmatrix}&space;\begin{bmatrix}&space;u&space;\\&space;v&space;\end{bmatrix}&space;\rightarrow&space;\begin{bmatrix}&space;u*(u*J11&space;&plus;&space;v*J12)&space;&&space;v*(u*J12&plus;v*J22)&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\dpi{120}&space;[u,v]\begin{bmatrix}&space;J11&space;&&space;J12\\&space;J12&space;&&space;J22&space;\end{bmatrix}&space;\begin{bmatrix}&space;u&space;\\&space;v&space;\end{bmatrix}&space;\rightarrow&space;\begin{bmatrix}&space;u*J11&space;&plus;&space;v*J12&space;&&space;u*J12&plus;v*J22&space;\end{bmatrix}&space;\begin{bmatrix}&space;u&space;\\&space;v&space;\end{bmatrix}&space;\rightarrow&space;\begin{bmatrix}&space;u*(u*J11&space;&plus;&space;v*J12)&space;&&space;v*(u*J12&plus;v*J22)&space;\end{bmatrix}" title="[u,v]\begin{bmatrix} J11 & J12\\ J12 & J22 \end{bmatrix} \begin{bmatrix} u \\ v \end{bmatrix} \rightarrow \begin{bmatrix} u*J11 + v*J12 & u*J12+v*J22 \end{bmatrix} \begin{bmatrix} u \\ v \end{bmatrix} \rightarrow \begin{bmatrix} u*(u*J11 + v*J12) & v*(u*J12+v*J22) \end{bmatrix}" /></a>
 
 
 
