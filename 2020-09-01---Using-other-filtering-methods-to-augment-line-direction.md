@@ -24,3 +24,6 @@ https://stackoverflow.com/questions/23171991/what-does-eigen-value-of-structure-
 Another slide deck describing eigenvectors.
 
 https://courses.cs.washington.edu/courses/cse455/09wi/Lects/lect6.pdf
+
+
+More information on how to calculate the EigenVector: https://www.mathworks.com/matlabcentral/fileexchange/12362-structure-tensor-introduction-and-tutorial
