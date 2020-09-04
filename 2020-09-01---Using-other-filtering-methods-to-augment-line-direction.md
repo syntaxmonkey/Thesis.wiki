@@ -27,3 +27,5 @@ https://courses.cs.washington.edu/courses/cse455/09wi/Lects/lect6.pdf
 
 
 More information on how to calculate the EigenVector: https://www.mathworks.com/matlabcentral/fileexchange/12362-structure-tensor-introduction-and-tutorial
+
+Additional reading on constructing the eigenvectors: https://machinelearningmastery.com/introduction-to-eigendecomposition-eigenvalues-and-eigenvectors/
