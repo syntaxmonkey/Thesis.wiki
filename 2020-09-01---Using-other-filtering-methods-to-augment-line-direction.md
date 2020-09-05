@@ -68,4 +68,11 @@ Latex:
 In some cases, we have to rotate the coordinate system.  Here is a site with several simple rotations: https://calcworkshop.com/transformations/rotation-rules/#:~:text=90%20Degree%20Rotation,y%20and%20make%20y%20negative.
 
 
+## Can now produce masked region of the original image
+
+We can now produce masked region of the original image.  This will be fed into Structure Tensor object to calculate the desired angle.
+
+TODO: Will need to change the order of operations.  Currently we shift the raster image after produce the angle and then generate the contour lines.  We will need to shift the raster image and generate the angles before drawing the contour lines.
+
+
 
