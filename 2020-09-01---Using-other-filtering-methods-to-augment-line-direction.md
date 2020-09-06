@@ -75,4 +75,9 @@ We can now produce masked region of the original image.  This will be fed into S
 TODO: Will need to change the order of operations.  Currently we shift the raster image after produce the angle and then generate the contour lines.  We will need to shift the raster image and generate the angles before drawing the contour lines.
 
 
+## Color2Gray salience greyscale implementation
+
+https://github.com/01akanksha/Spring2017Color2Gray
+
+
 
