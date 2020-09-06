@@ -77,6 +77,8 @@ TODO: Will need to change the order of operations.  Currently we shift the raste
 
 ## Color2Gray salience greyscale implementation
 
+Original paper: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiaxLS75tTrAhXPmVkKHQHtBisQFjAEegQIBhAB&url=http%3A%2F%2Fwww.cs.northwestern.edu%2F~ago820%2Fcolor2gray%2Fcolor2gray.pdf&usg=AOvVaw28m2vPB2CZzyEY7MZZqCQv
+
 https://github.com/01akanksha/Spring2017Color2Gray
 
 
