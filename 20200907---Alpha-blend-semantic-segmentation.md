@@ -17,7 +17,9 @@ This seems to have a very limited number of classes.
 
 ### Additional segmentation model
 
-https://pixellib.readthedocs.io/en/latest/video_ade20k.html#video-ade20k.
+Seems to perform better: https://morioh.com/p/b04406d57772
+
+Model download: https://github.com/ayoolaolafenwa/PixelLib/releases/download/1.3/deeplabv3_xception65_ade20k.h5
 
 
 
