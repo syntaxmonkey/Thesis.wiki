@@ -6,7 +6,7 @@ We will attempt to perform semantic segmentation of the original image.  The Sem
 
 ## Implementation 1: https://towardsdatascience.com/image-segmentation-with-six-lines-0f-code-acb870a462e8
 
-1. Install pixellib: _conda install pixellib_
+1. Install pixellib: _pip install pixellib_
 
 
 
