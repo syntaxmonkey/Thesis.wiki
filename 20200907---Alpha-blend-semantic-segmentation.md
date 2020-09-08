@@ -9,18 +9,23 @@ We will attempt to perform semantic segmentation of the original image.  The Sem
 1. Install pixellib: _pip install pixellib_
 Had to go through a re-install of Python.  Now running on python version 3.8.
 
-### Have the sample segmentation code running.
+## Have the sample segmentation code running.
 
 The baseline version of the code runs against the model _deeplabv3_xception_tf_dim_ordering_tf_kernels.h5_.  This can be downloaded here: https://github.com/ayoolaolafenwa/PixelLib/releases/download/1.1/deeplabv3_xception_tf_dim_ordering_tf_kernels.h5
 This seems to have a very limited number of classes.
 
 
-### Additional segmentation model
-
+### deeplabv3_xception65_ad320k.h5 performance
 Seems to perform better: https://morioh.com/p/b04406d57772
 
 Model download: https://github.com/ayoolaolafenwa/PixelLib/releases/download/1.3/deeplabv3_xception65_ade20k.h5
 
+This semantic segmentation method performs best when it finds an object from its training categories, e.g. a horse.
+
+
+### mask_rcnn_coco.h5 performance
+
+Model download: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjSntaMnNjrAhVIl3IEHe_0DV0QFjAAegQIAhAB&url=https%3A%2F%2Fgithub.com%2Fmatterport%2FMask_RCNN%2Freleases%2Fdownload%2Fv2.0%2Fmask_rcnn_coco.h5&usg=AOvVaw0nAUAmHpcXDQ6mPgV9NckR
 
 
 ## Pebble mosaic
