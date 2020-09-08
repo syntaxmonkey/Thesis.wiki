@@ -43,8 +43,14 @@ Model download: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&v
 This model only highlights the objects that it recognizes.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92424886-97d32c00-f153-11ea-97f0-f8cff38d683c.png">
 
-When it doesn't recognize the image, no segmentation occurs.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92422129-fc898900-f149-11ea-942e-3f8d2da1f028.png">
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92427560-c6a0d080-f15a-11ea-9ce3-80878b56cdd9.png">
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92427575-cef90b80-f15a-11ea-9207-525c73b17cda.png">
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92427592-d6b8b000-f15a-11ea-8ab0-c4a1e0467fb4.png">
+
 
 
 ## Pebble mosaic
