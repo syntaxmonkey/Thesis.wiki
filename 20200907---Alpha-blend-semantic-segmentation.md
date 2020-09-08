@@ -20,11 +20,11 @@ Seems to perform better: https://morioh.com/p/b04406d57772
 
 Model download: https://github.com/ayoolaolafenwa/PixelLib/releases/download/1.3/deeplabv3_xception65_ade20k.h5
 
-This semantic segmentation method performs best when it finds an object from its training categories, e.g. a horse.  However, the segmentation create far more segments than expected.
-![image](https://user-images.githubusercontent.com/18120151/92421664-b29fa380-f147-11ea-81ff-c307a82ebd53.png)
+This semantic segmentation method performs best when it finds an object from its training categories, e.g. a horse. The segmentation create far more segments than expected.
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92422054-9997f200-f149-11ea-8182-78a2f80c5260.png">
 
-However, if it is an object it does not recognize, it does some odd region identification:
-![image](https://user-images.githubusercontent.com/18120151/92421636-926fe480-f147-11ea-8940-352efa9da356.png)
+However, if it is an object it does not recognize, it does some odd region identification.  Although not completely correct, it may still prove useful.
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92422093-d4018f00-f149-11ea-986d-1ec26e479439.png">
 
 
 
@@ -36,10 +36,10 @@ Additional tutorial: https://www.analyticsvidhya.com/blog/2019/07/computer-visio
 Model download: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjSntaMnNjrAhVIl3IEHe_0DV0QFjAAegQIAhAB&url=https%3A%2F%2Fgithub.com%2Fmatterport%2FMask_RCNN%2Freleases%2Fdownload%2Fv2.0%2Fmask_rcnn_coco.h5&usg=AOvVaw0nAUAmHpcXDQ6mPgV9NckR
 
 This model only highlights the objects that it recognizes.
-![image](https://user-images.githubusercontent.com/18120151/92421715-f2668b00-f147-11ea-9113-a5479a93d1b1.png)
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92424886-97d32c00-f153-11ea-97f0-f8cff38d683c.png">
 
 When it doesn't recognize the image, no segmentation occurs.
-![image](https://user-images.githubusercontent.com/18120151/92421766-30fc4580-f148-11ea-9db0-5b368fff5d9f.png)
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92422129-fc898900-f149-11ea-942e-3f8d2da1f028.png">
 
 
 ## Pebble mosaic
