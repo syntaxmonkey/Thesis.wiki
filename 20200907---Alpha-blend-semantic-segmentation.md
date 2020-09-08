@@ -20,10 +20,10 @@ Seems to perform better: https://morioh.com/p/b04406d57772
 
 Model download: https://github.com/ayoolaolafenwa/PixelLib/releases/download/1.3/deeplabv3_xception65_ade20k.h5
 
-This semantic segmentation method performs best when it finds an object from its training categories, e.g. a horse. The segmentation create far more segments than expected.
+This semantic segmentation method performs best when it finds an object from its training categories, e.g. a horse. The segmentation create far more segments than expected.  However, if it is an object it does not recognize, it does some odd region identification.  Although not completely correct, it may still prove useful.
+
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92422054-9997f200-f149-11ea-8182-78a2f80c5260.png">
 
-However, if it is an object it does not recognize, it does some odd region identification.  Although not completely correct, it may still prove useful.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92422093-d4018f00-f149-11ea-986d-1ec26e479439.png">
 
 
