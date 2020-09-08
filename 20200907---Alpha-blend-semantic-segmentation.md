@@ -26,6 +26,11 @@ This semantic segmentation method performs best when it finds an object from its
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92422093-d4018f00-f149-11ea-986d-1ec26e479439.png">
 
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92426984-4a59bd80-f159-11ea-9e1b-ef68009a2904.png">
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92427023-66f5f580-f159-11ea-90ae-2ec9da3c56e9.png">
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92427033-6cebd680-f159-11ea-86df-06efe4d537a2.png">
 
 
 
