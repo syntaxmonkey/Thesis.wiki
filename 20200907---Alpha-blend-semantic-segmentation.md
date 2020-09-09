@@ -37,6 +37,7 @@ Additional tutorial: https://www.analyticsvidhya.com/blog/2019/07/computer-visio
 Model download: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjSntaMnNjrAhVIl3IEHe_0DV0QFjAAegQIAhAB&url=https%3A%2F%2Fgithub.com%2Fmatterport%2FMask_RCNN%2Freleases%2Fdownload%2Fv2.0%2Fmask_rcnn_coco.h5&usg=AOvVaw0nAUAmHpcXDQ6mPgV9NckR
 
 This model only highlights the objects that it recognizes.
+
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92424886-97d32c00-f153-11ea-97f0-f8cff38d683c.png">
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92422129-fc898900-f149-11ea-942e-3f8d2da1f028.png">
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92427560-c6a0d080-f15a-11ea-9ce3-80878b56cdd9.png">
