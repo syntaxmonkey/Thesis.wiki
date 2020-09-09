@@ -70,7 +70,11 @@ Blur 20x20
 2. Gaussian filter
 3. Median filter
 
+Distance 9
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92542595-2a88cf00-f217-11ea-8221-532d605f18b2.png">
 
+Distance 19
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92542742-95d2a100-f217-11ea-8c13-2ff75623e4db.png">
 
 
 
