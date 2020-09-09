@@ -76,7 +76,11 @@ Distance 9
 Distance 19
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92542742-95d2a100-f217-11ea-8c13-2ff75623e4db.png">
 
+Distance 31 --> min( <image dimensions> ) / 20.
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92543416-67ee5c00-f219-11ea-8333-416ec30879dd.png">
 
+Distance 61 --> min( <image dimensions> ) / 10.
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92543301-1fcf3980-f219-11ea-8d9a-58b145447b54.png">
 
 
 ## Pebble mosaic
