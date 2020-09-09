@@ -82,6 +82,9 @@ Distance 31 --> min( <image dimensions> ) / 20.
 Distance 61 --> min( <image dimensions> ) / 10.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92543301-1fcf3980-f219-11ea-8d9a-58b145447b54.png">
 
+Distance 121 --> min( <image dimensions> ) / 5.
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92543812-6a9d8100-f21a-11ea-9b8f-4e428725e52f.png">
+
 
 ## Pebble mosaic
 
