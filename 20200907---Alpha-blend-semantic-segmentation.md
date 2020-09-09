@@ -90,6 +90,12 @@ Distance 61 --> min( <image dimensions> ) / 10.
 Distance 121 --> min( <image dimensions> ) / 5.
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92543812-6a9d8100-f21a-11ea-9b8f-4e428725e52f.png">
 
+Median filter with min ( <image dimensions> ) / 10 seems to work reasonably with deeplabv3.
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92545444-24e2b780-f21e-11ea-98f8-2352231a4a29.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92545669-9f133c00-f21e-11ea-9dda-e94557aabefb.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92545681-a5a1b380-f21e-11ea-8e41-ec9ea2c063a1.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92545695-af2b1b80-f21e-11ea-995e-f1ede2568f52.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/18120151/92545714-b94d1a00-f21e-11ea-8d87-f70f9a42cfe5.png">
 
 ## Pebble mosaic
 
