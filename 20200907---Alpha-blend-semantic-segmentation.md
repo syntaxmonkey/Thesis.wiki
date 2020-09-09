@@ -52,6 +52,20 @@ This model only highlights the objects that it recognizes.
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92427592-d6b8b000-f15a-11ea-8ab0-c4a1e0467fb4.png">
 
 
+## Reducing noise of semantic segmentation
+
+The deeplabv3 semantic segmentation can produce many smaller segments.  For example, this segmentation image.
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92541653-a2092f00-f214-11ea-963e-4cacbf09f6e7.png">
+
+Test reducing the number of regions by testing these filters:
+1. Blur filter
+2. Gaussian filter
+3. Median filter
+
+
+
+
+
 
 ## Pebble mosaic
 
