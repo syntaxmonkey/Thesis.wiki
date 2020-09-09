@@ -67,7 +67,19 @@ Blur 20x20
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92542363-8868e700-f216-11ea-8b2a-9af04657a340.png">
 
 
-2. Gaussian filter
+2. Bilateral filter
+
+Bilateral(9, 75, 75)
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92544357-bc92d680-f21b-11ea-94ee-70db4732b4c8.png">
+
+Bilateral(20, 75, 75)
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92544473-011e7200-f21c-11ea-94c1-9205138a4a26.png">
+
+Bilateral(50, 75, 75)
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92544567-32973d80-f21c-11ea-8483-2441933e1901.png">
+
+
+
 3. Median filter
 
 Distance 9
