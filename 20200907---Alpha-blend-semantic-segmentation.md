@@ -59,6 +59,14 @@ The deeplabv3 semantic segmentation can produce many smaller segments.  For exam
 
 Test reducing the number of regions by testing these filters:
 1. Blur filter
+
+Blur 10x10
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92542217-332cd580-f216-11ea-9f83-68a0a5f78a5a.png">
+
+Blur 20x20
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/18120151/92542363-8868e700-f216-11ea-8b2a-9af04657a340.png">
+
+
 2. Gaussian filter
 3. Median filter
 
