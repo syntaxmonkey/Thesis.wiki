@@ -9,3 +9,8 @@ The paper describes how 'boids' attempt to implement natural animal behaviour, s
 We will only implement a small component of the flocking algorithm.  Unlike boids in motion, our regions are not in motion.  Our regions are defined by the following characteristics: pixels composing the region, the average colour, the average intensity, and the adjacent regions.  
 
 For our implementation, we want adjacent regions that are 'similar' to have the same line contour directions.  This would make it easier to visually identify similar regions.
+
+To support this, we need the following:
+1. Adjacency map for each region.
+2. Properties map for each region that stores: average colour, average intensity, and line direction.
+
