@@ -4,3 +4,8 @@ We can implement something similar for determining the direction of the lines.
 
 The paper describes how 'boids' attempt to implement natural animal behaviour, such as velocity matching, collision avoidance, and flock centering.  We will try to implement such logic for the regions and ensure that 'similar' regions will align the direction of their contour lines.
 
+# Flocking
+
+We will only implement a small component of the flocking algorithm.  Unlike boids in motion, our regions are not in motion.  Our regions are defined by the following characteristics: pixels composing the region, the average colour, the average intensity, and the adjacent regions.  
+
+For our implementation, we want adjacent regions that are 'similar' to have the same line contour directions.  This would make it easier to visually identify similar regions.
