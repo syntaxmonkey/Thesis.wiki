@@ -39,7 +39,7 @@ Now that we have the data structures, we need to effectively compare the colour 
 
 There is a package named colorMath that implements the deltaE: http://hanzratech.in/2015/01/16/color-difference-between-2-colors-using-python.html
 
-Questions about CIELab:
+### Questions about CIELab:
 1. Can we utilize the CIELab for segmentation?
 
 
