@@ -19,13 +19,17 @@ To support this, we need the following:
 
 We already produce an adjacency map.  We can reuse that data structure.  We generate the in the finishedImagedSLIC.
 
-### Average intensity
+### Average region intensity
 
 We already produce the Average intensity map.  This is generated quite early in the process: main --> SLICImage.  However, in the current process we generate the Average intensity map based on the image produced from the Semantic Segmentation mask and the original greyscale image.
 
 This needs to be changed.  We need to utilize the original greyscale image to determine the Average Intensity Map.
 
+** Changed to generate Intensity based on the original Greyscale image.
 
+### Average region colour
+
+Utilize the same algorithm for determining the average region intensity to calculate the average region colour.
 
 
 
