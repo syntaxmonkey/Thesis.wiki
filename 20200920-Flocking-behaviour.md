@@ -14,3 +14,16 @@ To support this, we need the following:
 1. Adjacency map for each region.
 2. Properties map for each region that stores: average colour, average intensity, and line direction.
 
+
+### Adjacency map
+
+We already produce an adjacency map.  We can reuse that data structure.  We generate the in the finishedImagedSLIC.
+
+### Average intensity
+
+We already produce the Average intensity map.  This is generated quite early in the process: main --> SLICImage
+
+
+
+
+
