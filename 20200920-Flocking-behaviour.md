@@ -33,6 +33,19 @@ Utilize the same algorithm for determining the average region intensity to calcu
 
 ** Have the average region colour.
 
+### Colour difference
+
+Now that we have the data structures, we need to effectively compare the colour differences between the regions.  According to wiki, RGB is not the best colour space to determine the perceptual distance between different colours.  CIELab is a the better choice for comparing the colour distance: https://en.wikipedia.org/wiki/Color_difference.
+
+There is a package named colorMath that implements the deltaE: http://hanzratech.in/2015/01/16/color-difference-between-2-colors-using-python.html
+
+Questions about CIELab:
+1. Can we utilize the CIELab for segmentation?
+
+
+
+
+
 
 
 
