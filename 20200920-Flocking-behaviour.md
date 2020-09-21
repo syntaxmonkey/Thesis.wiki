@@ -31,6 +31,8 @@ This needs to be changed.  We need to utilize the original greyscale image to de
 
 Utilize the same algorithm for determining the average region intensity to calculate the average region colour.
 
+** Have the average region colour.
+
 
 
 
