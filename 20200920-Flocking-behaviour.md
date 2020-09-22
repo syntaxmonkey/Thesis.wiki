@@ -58,6 +58,17 @@ We have all the components we need:
 
 Now need to iterate through each region and adjust angle appropriately.
 
+In the original flocking algorithm, they simulated the following behaviours:
+
+1. Collision avoidance
+2. Velocity matching
+3. Flock Centering
+
+We can implement similar logic with minor changes:
+1. Collision avoidance will be Difference Avoidance.  Regions will repel each other if they are sufficiently different.
+2. Velocity matching will be angle matching.  Regions that are similar will attempt to match angles.
+3. Flock centering is really a duplicate of Velocity matching in our case.  Can it be used in a different manner to add value?
+
 
 
 
