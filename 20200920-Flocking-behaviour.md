@@ -17,7 +17,11 @@ To support this, we need the following:
 
 ### Adjacency map
 
-We already produce an adjacency map.  We can reuse that data structure.  We generate the in the finishedImagedSLIC.
+We already produce an adjacency map.  We can reuse that data structure.  We generate the in the finishedImagedSLIC->genAdjacencyMap().
+
+The variable in question is finishedImagedSLIC.regionAdjacentRegions.
+
+`regionAdjacencyRegions[ index ] = list( adjacent region index )`
 
 ### Average region intensity
 
