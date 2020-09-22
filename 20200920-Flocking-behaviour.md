@@ -70,7 +70,10 @@ We can implement similar logic with minor changes:
 3. Flock centering is really a duplicate of Velocity matching in our case.  Can it be used in a different manner to add value?
 
 
+### Averaging angles
 
+Averaging angles can be problematic.  Here are potential options:
+https://www.themathdoctors.org/averaging-angles/
 
 
 
