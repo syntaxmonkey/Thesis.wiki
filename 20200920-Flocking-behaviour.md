@@ -48,6 +48,15 @@ There is a package named colorMath that implements the deltaE: http://hanzratech
 Answer: Attempting to segment using CIELab did not work very well.  I suspect the SLIC algorithm expects to use RGB, not CIELab.
 
 
+# Direction flocking algorithm
+
+We have all the components we need:
+1. Region Adjacency
+2. Region intensity
+3. Region CIELab colour
+4. Region direction based on Structure Tensor
+
+Now need to iterate through each region and adjust angle appropriately.
 
 
 
