@@ -83,5 +83,9 @@ The algorithm does a decent job of calculating the average angle.  However, the 
 
 Each angle vector has two directions, the positive and negative direction.  So when determining the average between two different angles, we need to take the average of the two closer directions.
 
-May be able to use this option: https://stackoverflow.com/questions/1878907/the-smallest-difference-between-2-angles
+May be able to use this option: https://stackoverflow.com/questions/1878907/the-smallest-difference-between-2-angles.  This does work.
+
+Now we can determine the minimal difference between two angles.
+
+### Attraction vs Repel
 
