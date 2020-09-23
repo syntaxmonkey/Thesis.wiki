@@ -79,7 +79,9 @@ We can implement similar logic with minor changes:
 Averaging angles can be problematic.  Here are potential options:
 https://www.themathdoctors.org/averaging-angles/
 
+The algorithm does a decent job of calculating the average angle.  However, the algorithm doesn't consider both directions of the angles.
 
+Each angle vector has two directions, the positive and negative direction.  So when determining the average between two different angles, we need to take the average of the two closer directions.
 
 
 
