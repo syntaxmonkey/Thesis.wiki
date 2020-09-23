@@ -87,5 +87,20 @@ May be able to use this option: https://stackoverflow.com/questions/1878907/the-
 
 Now we can determine the minimal difference between two angles.
 
+### Determining which regions should adjust their angle
+
+One we determine the colour differences between the regions, we have to select which regions will update their angle.  The naive approach is to select some static value.  However, this approach will not work generically across the board as the static threshold will likely be different for every image / segmentation.
+
+Another approach is to calculate all the differences between the regions and then determine the 20th percentile.  All regions that have differences below the 20th percentile are candidates for changing their angle.
+
+
+
+
+
+
+
+
 ### Attraction vs Repel
+
+
 
