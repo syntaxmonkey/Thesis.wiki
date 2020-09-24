@@ -102,6 +102,8 @@ Repel will be implemented similar to the Attraction.  We will calculate the 80th
 
 The Repel operation will push the current region's angle will be averaged with the angle perpendicular to the adjacent region's angle.
 
+**Repel functionality implemented.
+
 
 
 
