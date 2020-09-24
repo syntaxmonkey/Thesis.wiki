@@ -94,7 +94,13 @@ One we determine the colour differences between the regions, we have to select w
 Another approach is to calculate all the differences between the regions and then determine the 20th percentile.  All regions that have differences below the 20th percentile are candidates for changing their angle.
 
 
-### Attraction has been implemented of region angles has been implemented.
+### Attraction has been implemented of region angles with similar colours.
+
+### Repel 
+
+Repel will be implemented similar to the Attraction.  We will calculate the 80th percentile of all the adjacent region differences.  Regions that have difference greater than the 80th percentile will be a candidate for the Repel operation.
+
+The Repel operation will push the current region's angle will be averaged with the angle perpendicular to the adjacent region's angle.
 
 
 
