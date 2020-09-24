@@ -94,13 +94,14 @@ One we determine the colour differences between the regions, we have to select w
 Another approach is to calculate all the differences between the regions and then determine the 20th percentile.  All regions that have differences below the 20th percentile are candidates for changing their angle.
 
 
+### Attraction has been implemented of region angles has been implemented.
 
 
 
 
 
 
-### Attraction vs Repel
+
 
 
 
