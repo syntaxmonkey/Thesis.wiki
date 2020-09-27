@@ -105,6 +105,14 @@ The Repel operation will push the current region's angle will be averaged with t
 **Repel functionality implemented.
 
 
+# Results of Attract / Repel 
+
+The algorithm currently implemented will check all adjacent regions.  For each adjacent region, we calculate the colour difference.  If the colour difference is below a certain threshold, the region angles will "attract" or attempt to align.  If the colour difference is above a certain threshold, the region angles will "repel", or more specifically the current region will move toward the perpendicular angle of the adjacent region.
+
+## Results for Stripes
+
+The results for stripes lines illustrates some failings with this approach.
+
 
 
 
