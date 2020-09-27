@@ -111,13 +111,16 @@ The algorithm currently implemented will check all adjacent regions.  For each a
 
 ## Results for Stripes
 
-The results for stripes lines illustrates some failings with this approach.
+The results for stripes lines illustrates some failings with this approach.  The "PRE" image is the initially generated lines generated based purely on the Structure Tensor information.
 
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94353422-fc8cf280-003e-11eb-8a1b-2fe870691c52.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353422-fc8cf280-003e-11eb-8a1b-2fe870691c52.png">
 
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94353432-175f6700-003f-11eb-8b4a-4d8ba1a3f615.png">
+There are several observations:
+1. The 
 
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94353436-1e867500-003f-11eb-8694-9f3ea489ee69.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353432-175f6700-003f-11eb-8b4a-4d8ba1a3f615.png">
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353436-1e867500-003f-11eb-8694-9f3ea489ee69.png">
 
 
 
