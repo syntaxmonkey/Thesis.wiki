@@ -141,7 +141,20 @@ When we apply the Attract/Repel algorithm, the following will happen:
 
 With that information, we now consider several cases:
 
-## A, B, C, G, H, and I start horizontal.  D, E, and F start horizontal.
+## Case 1: A, B, C, G, H, and I start horizontal.  D, E, and F start horizontal.
+
+### Region D
+
+Because it is attracted to region E, it will have a force trying to keep it horizontal.  However, regions A and G will be repelling forces.  Since regions A and G are horizontal, the repel effect will attempt to make region E vertical.  Over time, assuming nothing else changes, region E would approach some angle between vertical and horizontal.
+
+### Region E
+
+Region E will be attracted by D and F and will attempt to keep it horizontal.  Regions B and H will attempt to repel region E and force it to be vertical.  Over time, region E would end up with angle 45 degrees.
+
+
+## Case 2: A, B, C, G, H, and I start horizontal.  D, E, and F start horizontal.
+
+
 
 
 
