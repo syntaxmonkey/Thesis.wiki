@@ -127,10 +127,9 @@ Our theory is that the Repel functionality caused the problem.  Looking at the p
 
 <img width="446" alt="image" src="https://user-images.githubusercontent.com/18120151/94354435-fef44a00-0048-11eb-9c0c-e1068936fd66.png">
 
-Let us start with regions D, E, and F having horizontal lines.  These regions also have similar colour values.  Regions A, B, C, G, H, and I  have different colour values from D, E, and F.  Consequent
+Let us start with regions D, E, and F having horizontal lines.  These regions also have similar colour values.  Regions A, B, C, G, H, and I  have different colour values from D, E, and F.
 
-<img width="448" alt="image" src="https://user-images.githubusercontent.com/18120151/94354523-d587ee00-0049-11eb-9c50-b5a77f6755a2.png">
+<img width="440" alt="image" src="https://user-images.githubusercontent.com/18120151/94354548-213a9780-004a-11eb-9f5b-c5daa927aff2.png">
 
-
-
+When we apply the Attract/Repel algorithm, the following will happen:
 
