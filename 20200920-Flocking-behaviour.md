@@ -178,6 +178,6 @@ One option to prevent deadlock is apply some form of priority.
 
 ### Intensity priority
 
-When performing the repel operation, we can utilize the region intensity as the priority value.  If the intensity of the current region is greater than the intensity of the adjacent region, do not adjust the angle of the current region.  However, if the intensity of the adjacent region is greater than the current region, adjust the angle of the current region.
+When performing the repel operation, we can utilize the region intensity as the priority value.  If the intensity of the current region is darker than the intensity of the adjacent region, do not adjust the angle of the current region.  However, if the intensity of the adjacent region is darker than the current region, adjust the angle of the current region.
 
 
