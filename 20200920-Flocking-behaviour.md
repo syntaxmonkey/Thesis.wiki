@@ -144,3 +144,4 @@ With that information, we now consider several cases:
 ## A, B, C, G, H, and I start horizontal.  D, E, and F start horizontal.
 
 
+
