@@ -167,5 +167,7 @@ Unfortunately, we will not always have two sets of regions that have perpendicul
 
 ## More complex examples
 
-The examples above is somewhat simplistic.  
+The examples above is somewhat simplistic.  Here is another example.  Region A would have 
+
+<img width="440" alt="image" src="https://user-images.githubusercontent.com/18120151/94356466-f73ea080-005c-11eb-8224-21a6b25757bd.png">
 
