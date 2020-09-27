@@ -165,5 +165,7 @@ Region E would be attracted by D and F, keeping it horizontal.  Regions B and H 
 
 Unfortunately, we will not always have two sets of regions that have perpendicular angles.  With any other combination of angles, the results will fall between case 1 and case 2.
 
+## More complex examples
 
+The examples above is somewhat simplistic.  
 
