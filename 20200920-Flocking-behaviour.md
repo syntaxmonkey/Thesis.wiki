@@ -120,8 +120,7 @@ There are several observations:
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353432-175f6700-003f-11eb-8b4a-4d8ba1a3f615.png">
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353436-1e867500-003f-11eb-8694-9f3ea489ee69.png">
-
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353746-9efaa500-0042-11eb-99af-ec8eee13f0a3.png">
 
 
 
