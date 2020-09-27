@@ -152,9 +152,18 @@ Because it is attracted to region E, it will have a force trying to keep it hori
 Region E will be attracted by D and F and will attempt to keep it horizontal.  Regions B and H will attempt to repel region E and force it to be vertical.  Over time, region E would end up with angle 45 degrees.
 
 
-## Case 2: A, B, C, G, H, and I start horizontal.  D, E, and F start horizontal.
+## Case 2: A, B, C, G, H, and I start vertical.  D, E, and F start horizontal.
+
+### Region D
+
+Region D would be attracted to Region E and will attempt to keep it horizontal.  However, regions A and G would repel region D.  Since regions A and G are vertical, they would try to force region E to be horizontal.  This is a stable situation for region E.
+
+### Region E
+
+Region E would be attracted by D and F, keeping it horizontal.  Regions B and H will repel region E, keeping it horizontal.  Again, this is a stable situation.
 
 
+Unfortunately, we will not always have two sets of regions that have perpendicular angles.  With any other combination of angles, the results will fall between case 1 and case 2.
 
 
 
