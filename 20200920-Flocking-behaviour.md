@@ -132,4 +132,7 @@ Let us start with regions D, E, and F having horizontal lines.  These regions al
 <img width="440" alt="image" src="https://user-images.githubusercontent.com/18120151/94354548-213a9780-004a-11eb-9f5b-c5daa927aff2.png">
 
 When we apply the Attract/Repel algorithm, the following will happen:
+1. Region A will have two adjacent regions, B and D.  It will be attracted to B and Repelled by D.
+2. Region B will have three adjacent regions, A, C, and E.  It will be attracted to A and C while being repelled by E.
+3. Region C will have two adjacent regions, B and 
 
