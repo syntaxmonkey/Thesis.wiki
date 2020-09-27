@@ -165,9 +165,13 @@ Region E would be attracted by D and F, keeping it horizontal.  Regions B and H 
 
 Unfortunately, we will not always have two sets of regions that have perpendicular angles.  With any other combination of angles, the results will fall between case 1 and case 2.
 
-## More complex examples
+## More complex example
 
-The examples above is somewhat simplistic.  Here is another example.  Region A would have 
+The examples above is somewhat simplistic.  Here is another example.  Region A would have four supporting regions that would reinforce its angle while it only has two regions that repel it.  As a result, Region would retain its angle.  Regions F and G would forced to a perpendicular angle.
 
-<img width="440" alt="image" src="https://user-images.githubusercontent.com/18120151/94356466-f73ea080-005c-11eb-8224-21a6b25757bd.png">
+<img width="440" alt="image" src="https://user-images.githubusercontent.com/18120151/94356491-4553a400-005d-11eb-933b-d88d42e38912.png">
 
+
+# Priority
+
+One option to prevent deadlock is apply some form of priority.
