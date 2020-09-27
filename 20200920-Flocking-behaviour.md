@@ -123,9 +123,11 @@ There are several observations:
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353746-9efaa500-0042-11eb-99af-ec8eee13f0a3.png">
 
-Our theory is that the Repel functionality caused the problem.
+Our theory is that the Repel functionality caused the problem.  Looking at the partition below, we have 9 regions.
 
+<img width="446" alt="image" src="https://user-images.githubusercontent.com/18120151/94354435-fef44a00-0048-11eb-9c0c-e1068936fd66.png">
 
+Let us start with regions D, E, and F having horizontal lines.  These regions also have similar colour values.  Regions A, B, C, G, H, and I  have different colour values from D, E, and F.  Consequent
 
 
 
