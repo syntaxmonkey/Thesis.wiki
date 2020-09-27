@@ -136,3 +136,11 @@ When we apply the Attract/Repel algorithm, the following will happen:
 2. Region B will have three adjacent regions: A, C, and E.  It will be attracted to A and C while being repelled by E.
 3. Region C will have two adjacent regions: B and F.  It will be attracted to B and repelled by F.
 4. Region D will have three adjacent regions: A, E, and G.  It will be attracted to E and repelled by A and G.
+5. Region E will have 4 adjacent regions: B, D, F, and H.  It will be attracted to D and F, but repelled by B and H.
+6. Region F will have 3 adjacent regions: C, E, and I.  It will be attracted to E, but repelled by C and I.
+
+With that information, we now consider several cases:
+
+## A, B, C, G, H, and I start horizontal.  D, E, and F start horizontal.
+
+
