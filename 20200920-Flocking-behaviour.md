@@ -117,11 +117,13 @@ The results for stripes lines illustrates some failings with this approach.  The
 
 There are several observations:
 1. The angles of the PRE lines are only based on the Structure Tensor information.  The lines follow the contour of the lines relatively well.
-2. The angles of the POST image have indeed rotated.  However, some of regions along the dark lines rotated.  Our theory is that the Repel functionality caused the problem.
+2. The angles of the POST image have indeed rotated.  However, some of regions along the dark lines rotated.
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353432-175f6700-003f-11eb-8b4a-4d8ba1a3f615.png">
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/94353746-9efaa500-0042-11eb-99af-ec8eee13f0a3.png">
+
+Our theory is that the Repel functionality caused the problem.
 
 
 
