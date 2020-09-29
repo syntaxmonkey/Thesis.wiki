@@ -2,3 +2,10 @@ Leading up to this point, we have been calculating the CIELab colour difference 
 
 Here are the distributions for three test images:
 
+### Chair
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94512101-3d286f80-01e9-11eb-9a7d-6b40a98b862c.png">
+
+<img width="576" alt="image" src="https://user-images.githubusercontent.com/18120151/94512115-46194100-01e9-11eb-91d7-7527272aa08c.png">
+
+<img width="571" alt="image" src="https://user-images.githubusercontent.com/18120151/94512130-4fa2a900-01e9-11eb-9c6f-1055d5278118.png">
