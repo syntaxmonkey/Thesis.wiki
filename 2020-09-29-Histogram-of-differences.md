@@ -18,3 +18,11 @@ Here are the distributions for three test images:
 <img width="479" alt="image" src="https://user-images.githubusercontent.com/18120151/94513080-c80a6980-01eb-11eb-8a27-c2cf555faa8e.png">
 
 <img width="567" alt="image" src="https://user-images.githubusercontent.com/18120151/94513284-541c9100-01ec-11eb-8d95-eef730f27ea6.png">
+
+### Horse
+
+<img width="501" alt="image" src="https://user-images.githubusercontent.com/18120151/94513400-9b0a8680-01ec-11eb-8a4a-a13aa99c6edc.png">
+
+<img width="604" alt="image" src="https://user-images.githubusercontent.com/18120151/94513427-a78edf00-01ec-11eb-88b8-ee003b466ab0.png">
+
+<img width="574" alt="image" src="https://user-images.githubusercontent.com/18120151/94513489-ce4d1580-01ec-11eb-911f-91fd49d27d48.png">
