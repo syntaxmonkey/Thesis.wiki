@@ -74,4 +74,10 @@ The second image may have regions with red lines.  The red lines indicate stable
 
 # Drawing longest line first
 
-In drawing lines for the region, we simply started at the first index in the list.  However, the first line was not always the longest line in the region.  For areas with that have very few, even just one line, this could result in sparse small lines.  In these sparse regions, we want to display the longest line possible.  We have made this change and it has a large impact on the sparse regions as can be seen below.
+In drawing lines for the region, we simply started at the first index in the list.  However, the first line was not always the longest line in the region.  For areas with that have very few, even just one line, this could result in sparse small lines.  In these sparse regions, we want to display the longest line possible.  We will still allow shorter lines, however, given that the regions are sparse, there will likely be only one line. We have made this change and it has a large impact on the sparse regions as can be seen below.
+
+The first image contains small lines in the sparse areas.  The second image contains long lines in the sparse regions.
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94830237-61e33980-03d9-11eb-81cf-f811c4c45ff2.png">
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94830214-5bed5880-03d9-11eb-8f74-f80be9efc22e.png">
