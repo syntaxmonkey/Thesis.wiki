@@ -66,3 +66,9 @@ The second image may have regions with red lines.  The red lines indicate stable
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94754069-2eaf9480-035e-11eb-96d5-6f7ad2c7962b.png">
 
+### Fire Hydrant
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94754173-80f0b580-035e-11eb-9e5d-d7c7ebb13189.png">
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94754186-864e0000-035e-11eb-8761-85dee03189b9.png">
+
+
