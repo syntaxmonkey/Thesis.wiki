@@ -47,6 +47,15 @@ For Attraction, any difference value in the first three bins will attract.  The 
 
 Originally we were simply averaging the directions of regions.  However, this effectively provided each region equal weighting.  A better approach is to utilize a region differentiating property.  In our case, we will utilize the intensity of the region.  Darker regions have greater weight than lighter regions.
 
+# Attract/Repel V2
+
+All of the changes above culminate in Attract/Repel V2.
+
+Here are some samples.  The First image is with early attract/repel logic.  The second image utilizes Attract/Repel V2.
+
+<img width="574" alt="image" src="https://user-images.githubusercontent.com/18120151/94753793-57835a00-035d-11eb-9aba-7de9e7b3654b.png">
+
+<img width="574" alt="image" src="https://user-images.githubusercontent.com/18120151/94753807-5fdb9500-035d-11eb-80ff-1dac0fe08f60.png">
 
 
 
