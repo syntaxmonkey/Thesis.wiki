@@ -33,5 +33,21 @@ Here are the distributions for three test images:
 <img width="574" alt="image" src="https://user-images.githubusercontent.com/18120151/94513489-ce4d1580-01ec-11eb-911f-91fd49d27d48.png">
 
 
-Based on this information, we are utilizing using the bin edges as the thresholds instead of percentile.
+# Using histogram bins
+
+The original implementation had assumed a normal distribution for the differences values between regions.  Based on the evidence above, the distribution actually resembles negative exponential.
+
+This doesn't change our approach of utilizing percentiles, however, it does impact which percentiles we select.
+
+Given the large number of regions that are similar, we want all those regions to attract.  As an approach, we will utilize the bins of the histogram.
+
+For Attraction, any difference value in the first three bins will attract.  The values in all the other bins will repel.
+
+# Weighted direction average
+
+Originally we were simply averaging the directions of regions.  However, this effectively provided each region equal weighting.  A better approach is to utilize a region differentiating property.  In our case, we will utilize the intensity of the region.  Darker regions have greater weight than lighter regions.
+
+
+
+
 
