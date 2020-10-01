@@ -53,6 +53,8 @@ All of the changes above culminate in Attract/Repel V2.
 
 Here are some comparisons.  The First image of the pair uses early attract/repel logic.  The second image of the pair uses Attract/Repel V2.
 
+The second image may have regions with red lines.  The red lines indicate stable regions that have relatively high coherency.
+
 ### Horse
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94753793-57835a00-035d-11eb-9aba-7de9e7b3654b.png">
 
@@ -60,5 +62,7 @@ Here are some comparisons.  The First image of the pair uses early attract/repel
 
 
 ### Chair
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94754056-26eff000-035e-11eb-96ce-1928bab7a533.png">
 
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94754069-2eaf9480-035e-11eb-96d5-6f7ad2c7962b.png">
 
