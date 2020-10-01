@@ -72,3 +72,6 @@ The second image may have regions with red lines.  The red lines indicate stable
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94754186-864e0000-035e-11eb-8761-85dee03189b9.png">
 
 
+# Drawing longest line first
+
+In drawing lines for the region, we simply started at the first index in the list.  However, the first line was not always the longest line in the region.  For areas with that have very few, even just one line, this could result in sparse small lines.  In these sparse regions, we want to display the longest line possible.  We have made this change and it has a large impact on the sparse regions as can be seen below.
