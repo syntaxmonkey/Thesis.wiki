@@ -85,5 +85,9 @@ The first image contains small lines in the sparse areas.  The second image cont
 
 # Region Angle visualization
 
-Now generating new visualization that better identifies the angle of each region.  We simply draw the longest line of the region.
+Now generating new visualization that better identifies the angle of each region.  We simply draw the longest line of the region.  Both images are of the same image.  The first image does not contain the SLIC region outlines while the second image does contain the SLIC region outlines.  The SLIC region outlines make it much easier to assess the appropriateness of the region angles.
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94882862-1d868680-0437-11eb-9e50-d71918517d92.png">
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94882870-2414fe00-0437-11eb-8a91-c33a9d87ba06.png">
 
