@@ -81,3 +81,9 @@ The first image contains small lines in the sparse areas.  The second image cont
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94830237-61e33980-03d9-11eb-81cf-f811c4c45ff2.png">
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94830214-5bed5880-03d9-11eb-8f74-f80be9efc22e.png">
+
+
+# Region Angle visualization
+
+Now generating new visualization that better identifies the angle of each region.  We simply draw the longest line of the region.
+
