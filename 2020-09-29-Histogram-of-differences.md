@@ -91,3 +91,12 @@ Now generating new visualization that better identifies the angle of each region
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/94882870-2414fe00-0437-11eb-8a91-c33a9d87ba06.png">
 
+
+# Refining the Attract/Repel algorithm
+
+In the current algorithm (Attract/Repel 2), regions of lower intensity cannot update the angle of a region with higher intensity.  This introduces regions that act as blockages.  In the image below, we see there are two dark regions up the handle of the blade.  On either side of the the darker regions are lighter regions.  Since the lighter regions cannot update darker regions, the darker regions effectively become immutable.  Attract/Repel 3 will change this behaviour.  Lighter regions will now be able to update darker regions.  However, since we utilize the intensity as the weighting, the darker regions still have a larger pull.
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/94997405-d56f7d00-0578-11eb-807e-4726758d8969.png">
+
+## Results
+
