@@ -143,6 +143,8 @@ The resulting etching has thinner lines in regions that are lighter.  In combina
 
 We want to compare allowing blank regions vs not allowing blank regions.
 
-# 
+# Results
+
+
 
 
