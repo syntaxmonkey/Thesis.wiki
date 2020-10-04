@@ -100,3 +100,14 @@ In the current algorithm (Attract/Repel 2), regions of lower intensity cannot up
 
 ## Results
 
+Making that change in Attract/Repel does solve part of the problem to a certain degree.
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006006-18f3d680-05cd-11eb-8363-66273ab4501c.png">
+
+
+# Allow blank regions
+
+We try allow blank regions.  If the intensity of a region is above a certain threshold, we automatically draw no lines in that region.
+
+## Results
+
