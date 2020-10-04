@@ -145,9 +145,12 @@ We want to compare allowing blank regions vs not allowing blank regions.
 
 # Results
 
-Two things are visible.  First, images such as the horse where the background is lighter, but is not completely white, does have the desired effect.  The lighter regions are not as thick and as a result are not as visually dark.  The shoe also exhibits this behaviour, however, the lines are extremely thin and require zooming in for the lines to be visible.
+Two things are visible.  First, images such as the horse where the background is lighter, but is not completely white, does have the desired effect.  The lighter regions are not as thick and as a result are not as visually dark.  Most of the images exhibit this behaviour to varying degrees.  The result is that the darker images are more visible.
+
+The hands are an inverted image where the background is darker than the object of interest.  Here the contrast as is not strong.  Although the outlines of the hands are visible, the separation of the object from the background is not as pronounced.
 
 
+Second, in the synthetic image of the triangle, the background has an intensity of 255.  These regions should have the thinnest lines.  However, the lines are not visible.  The drawing package has a practical limit for line thickness.  This have a similar effect as allowing blank regions.  However, as noted before, this approach is less abrupt than the allowing blank regions.  This approach has the possibility of gradually fading regions until they become blank.
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017387-0ad2a400-0627-11eb-8231-2ed578db4c00.png">
 
@@ -162,5 +165,13 @@ Two things are visible.  First, images such as the horse where the background is
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017425-4a00f500-0627-11eb-9f33-0ec21588e39d.png">
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017446-5c7b2e80-0627-11eb-8bfc-a2eb466be75c.png">
+
+
+# Vary line thickness without reducing line density
+
+Lighter regions currently experience a double reduction in coverage: reduced line density and reduced line thickness.  To produce a proper comparison, we will make the line density static.
+
+# Results
+
 
 
