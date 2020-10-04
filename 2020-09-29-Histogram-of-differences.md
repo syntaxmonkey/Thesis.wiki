@@ -138,3 +138,11 @@ The resulting etching has thinner lines in regions that are lighter.  In combina
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006279-d7fdc100-05d0-11eb-9747-ee88ee6dd441.png">
 
+
+# Vary line width without blank regions
+
+We want to compare allowing blank regions vs not allowing blank regions.
+
+# 
+
+
