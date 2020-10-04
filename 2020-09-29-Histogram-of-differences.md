@@ -113,6 +113,8 @@ We try allow blank regions.  If the intensity of a region is above a certain thr
 
 The upper portion of the image is blanked.  However, the blank region is only a portion of the sky.  The blank portion of the etched image almost implies a feature boundary that does not exist in the original image.
 
-<img width="1332" alt="image" src="https://user-images.githubusercontent.com/18120151/95006089-5016b780-05ce-11eb-80c4-c5c37271d1ea.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006209-cb2c9d80-05cf-11eb-9bfa-e136177b8ec6.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006089-5016b780-05ce-11eb-80c4-c5c37271d1ea.png">
 
 
