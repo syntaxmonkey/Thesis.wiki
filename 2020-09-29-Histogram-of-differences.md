@@ -118,3 +118,12 @@ The upper portion of the image is blanked.  However, the blank region is only a 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006089-5016b780-05ce-11eb-80c4-c5c37271d1ea.png">
 
 
+# Vary line width
+
+We implement line width variation based on region intensity.
+
+# Results
+
+The resulting etching has thinner lines in regions that are lighter.
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006242-49893f80-05d0-11eb-865f-2dfa1169e52e.png">
