@@ -145,6 +145,22 @@ We want to compare allowing blank regions vs not allowing blank regions.
 
 # Results
 
+Two things are visible.  First, images such as the horse where the background is lighter, but is not completely white, does have the desired effect.  The lighter regions are not as thick and as a result are not as visually dark.  The shoe also exhibits this behaviour, however, the lines are extremely thin and require zooming in for the lines to be visible.
 
+
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017387-0ad2a400-0627-11eb-8231-2ed578db4c00.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017389-145c0c00-0627-11eb-8085-2ca0c42c9e87.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017401-20e06480-0627-11eb-963d-1f8e0428524e.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017408-2fc71700-0627-11eb-8636-a56014b8016b.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017420-41102380-0627-11eb-93cd-160dd658a57d.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017425-4a00f500-0627-11eb-9f33-0ec21588e39d.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95017446-5c7b2e80-0627-11eb-8bfc-a2eb466be75c.png">
 
 
