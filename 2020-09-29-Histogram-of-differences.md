@@ -119,7 +119,11 @@ The upper portion of the image is blanked.  However, the blank region is only a 
 
 However, when the lighter region is removed sufficiently completely, the effect is acceptable.
 
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006363-dd0f4000-05d1-11eb-8c64-aec41508ae92.png">
+
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006336-902b6980-05d1-11eb-9b80-af3402821b51.png">
+
 
 
 # Vary line width
