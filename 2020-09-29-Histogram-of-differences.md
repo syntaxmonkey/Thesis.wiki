@@ -124,6 +124,9 @@ We implement line width variation based on region intensity.
 
 # Results
 
-The resulting etching has thinner lines in regions that are lighter.
+The resulting etching has thinner lines in regions that are lighter.  In combination with blank regions, the effects are more acceptable.  When blank regions were implemented full intensity lines, there was an abrupt stop to the lines.  With varying line thickness, the transition is more gradual.
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006242-49893f80-05d0-11eb-865f-2dfa1169e52e.png">
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95006279-d7fdc100-05d0-11eb-9747-ee88ee6dd441.png">
+
