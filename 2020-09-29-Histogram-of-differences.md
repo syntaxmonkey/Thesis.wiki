@@ -174,21 +174,21 @@ Lighter regions currently experience a double reduction in coverage: reduced lin
 # Results
 The line with variation with constant line density works somewhat.  Perhaps the most dense regions should have more lines.  If we look at the synthetic triangle, the body of the triangle should be 0 intensity.  It should have a higher level of coverage.
 
-<img width="1120" alt="image" src="https://user-images.githubusercontent.com/18120151/95023079-ff907000-0648-11eb-8a89-437941f85cfd.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95023079-ff907000-0648-11eb-8a89-437941f85cfd.png">
 
-<img width="454" alt="image" src="https://user-images.githubusercontent.com/18120151/95023084-07e8ab00-0649-11eb-8e34-cc460d6b97ae.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/95023084-07e8ab00-0649-11eb-8e34-cc460d6b97ae.png">
 
-<img width="1024" alt="image" src="https://user-images.githubusercontent.com/18120151/95023091-0fa84f80-0649-11eb-8a5e-63e31fdafb26.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95023091-0fa84f80-0649-11eb-8a5e-63e31fdafb26.png">
 
-<img width="552" alt="image" src="https://user-images.githubusercontent.com/18120151/95023095-18008a80-0649-11eb-87ea-68774c7f26c9.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/95023095-18008a80-0649-11eb-87ea-68774c7f26c9.png">
 
-<img width="1114" alt="image" src="https://user-images.githubusercontent.com/18120151/95023105-25b61000-0649-11eb-96e0-1b4f6f305368.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95023105-25b61000-0649-11eb-96e0-1b4f6f305368.png">
 
-<img width="554" alt="image" src="https://user-images.githubusercontent.com/18120151/95023119-32d2ff00-0649-11eb-81cb-0343a38d142d.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/95023119-32d2ff00-0649-11eb-81cb-0343a38d142d.png">
 
-<img width="829" alt="image" src="https://user-images.githubusercontent.com/18120151/95023127-41b9b180-0649-11eb-9763-16676e9a1c95.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95023127-41b9b180-0649-11eb-9763-16676e9a1c95.png">
 
-<img width="1112" alt="image" src="https://user-images.githubusercontent.com/18120151/95023138-4c744680-0649-11eb-98e2-042291a4565b.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/18120151/95023138-4c744680-0649-11eb-98e2-042291a4565b.png">
 
 
 # Tweak line coverage 
