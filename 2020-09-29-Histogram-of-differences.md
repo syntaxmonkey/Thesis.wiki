@@ -198,7 +198,23 @@ Regions with an intensity of zero should have near 100% line coverage.  Need to 
 Also should make intensity 255 have the smallest line possible.  Try using this function to determine line width: (-regionIntensity/255) + 1.01.
 
 ## Results
+There varying levels of success with this approach.  The line thickness definitely has the effect of indicating darker regions.  However, in the case of the chair, it is not a very large visible difference despite the visual different in colour intensity.  Based on the synthetic triangle image, this scheme works almost perfectly.  The background regions are almost white because of how thin the lines are.  Similarly, the pineapple is well presented with the light background.
 
+<img width="1115" alt="image" src="https://user-images.githubusercontent.com/18120151/95036271-663b7b00-0695-11eb-9f0c-83353b825d80.png">
+
+<img width="455" alt="image" src="https://user-images.githubusercontent.com/18120151/95036287-72273d00-0695-11eb-846c-f32773089ce2.png">
+
+<img width="1022" alt="image" src="https://user-images.githubusercontent.com/18120151/95036302-7b180e80-0695-11eb-860a-b614ed6bb7e9.png">
+
+<img width="551" alt="image" src="https://user-images.githubusercontent.com/18120151/95036313-8408e000-0695-11eb-8e74-cd9c414e6d06.png">
+
+<img width="1117" alt="image" src="https://user-images.githubusercontent.com/18120151/95036326-8ec37500-0695-11eb-8c3f-0e4a0773825c.png">
+
+<img width="552" alt="image" src="https://user-images.githubusercontent.com/18120151/95036332-96831980-0695-11eb-9f2e-555c9e0ec0da.png">
+
+<img width="832" alt="image" src="https://user-images.githubusercontent.com/18120151/95036553-4f495880-0696-11eb-9c4e-bba6a969eb10.png">
+
+<img width="1115" alt="image" src="https://user-images.githubusercontent.com/18120151/95036575-5f613800-0696-11eb-83e4-3c428fbda94a.png">
 
 
 
