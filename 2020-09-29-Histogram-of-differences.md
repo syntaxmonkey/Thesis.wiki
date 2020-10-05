@@ -195,4 +195,5 @@ The line with variation with constant line density works somewhat.  Perhaps the 
 
 Regions with an intensity of zero should have near 100% line coverage.  Need to experiment to determine what value that should be.
 
+Also should make intensity 255 have the smallest line possible.
 
