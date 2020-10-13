@@ -6,6 +6,11 @@ Python has a built in module that can save objects to file.  We will utilize thi
 
 1. Use Pickle to save an Object.
 2. Load the Object from file.
-3. Canonicalize filenames.  We need to include image name and various other parameters.
-4. .1> adsfb
+3. Canonicalize filenames.  
+  1.1 SLIC0
+  1.2 compactness
+  1.3 Number of regions.
+4. Integrate with existing code.
+5. Determine which 
+
 
