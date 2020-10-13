@@ -8,6 +8,7 @@ Python has a built in module that can save objects to file.  We will utilize thi
    1. Can save a List to file.
 2. Load the Object from file.
    1. Can load the List object from file.
+1. Try more complex object save and load.
 3. Canonicalize filenames.  
    1. SLIC0
    2. Compactness
