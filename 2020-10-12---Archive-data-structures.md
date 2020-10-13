@@ -15,7 +15,12 @@ Python has a built in module that can save objects to file.  We will utilize thi
    3. Number of regions
    4. Semantic Segmentation percentage
       - The solution accounts for segment count, compactness, attract threshold, semantic segmentation type, and semantic ratio.
-4. Integrate with existing code.
-5. Determine which 
+
+4. Integrate with existing code.  What is the best location for saving objects to file and loading them back in?
+   1. Complete as possible?  This will save the supporting objects as well as the lines.
+      - This has the advantage of reloading a specific run.  It also means that we do not have to regenerate many of the data structures.  However, it means that we have to clear a bunch of information if we modify the algorithm.
+   2. Save only the Mesh objects?  The BFF flattening takes the longest amount of time.  If we save this information and reload that, it rest of the processing should take minimal time.  Also, we are also still modifying the algorithm in experimentation.  This would allow maximum flexibility.
+
+
 
 
