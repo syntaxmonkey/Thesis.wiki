@@ -5,10 +5,9 @@ A lot of time is spent calling BFF to transform our regions into flattened regio
 Python has a built in module that can save objects to file.  We will utilize this module: https://stackoverflow.com/questions/4529815/saving-an-object-data-persistence.
 
 1. Use Pickle to save an Object.
-   1. Can save a List to file.
+   - Can save a List to file.
 2. Load the Object from file.
-   1. Can load the List object from file.
-1. Try more complex object save and load.
+   - Can load the List object from file.
 3. Canonicalize filenames.
    1. SLIC0
    2. Compactness
