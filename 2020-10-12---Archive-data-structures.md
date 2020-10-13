@@ -18,6 +18,8 @@ Python has a built in module that can save objects to file.  We will utilize thi
    1. Complete as possible?  This will save the supporting objects as well as the lines.
       - This has the advantage of reloading a specific run.  It also means that we do not have to regenerate many of the data structures.  However, it means that we have to clear a bunch of information if we modify the algorithm.
    2. Save only the Mesh objects?  The BFF flattening takes the longest amount of time.  If we save this information and reload that, it rest of the processing should take minimal time.  Also, we are also still modifying the algorithm in experimentation.  This would allow maximum flexibility.
+      - Going to implement approach #2.  It provides the most flexibility.  Aside from BFF flattening, the rest of the algorithm runs relatively quickly.
+
 
 
 
