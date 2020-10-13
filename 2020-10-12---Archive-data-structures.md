@@ -7,5 +7,5 @@ Python has a built in module that can save objects to file.  We will utilize thi
 1. Use Pickle to save an Object.
 2. Load the Object from file.
 3. Canonicalize filenames.  We need to include image name and various other parameters.
-3.1 adfsfd
-3.2 asdfsdfd
+> 1 adfsfd
+> asdfsdfd
