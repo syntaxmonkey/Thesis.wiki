@@ -8,8 +8,8 @@ Python has a built in module that can save objects to file.  We will utilize thi
 2. Load the Object from file.
 3. Canonicalize filenames.  
  1. SLIC0
- 1. Compactness
- 1. Number of regions
+ 2. Compactness
+ 3. Number of regions
 4. Integrate with existing code.
 5. Determine which 
 
