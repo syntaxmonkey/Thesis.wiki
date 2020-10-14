@@ -26,6 +26,8 @@ Attempting to pickle the meshObj and flattenedMesh failed.  The error indicates 
 
 `TypeError: cannot pickle 'matplotlib._tri.Triangulation' object`
 
-Need to determine which part of the meshObj has the Triangulation object.
+1. In the MeshObj class, the self.triangulation is the 'matplotlib._tri.Triangulation'.  May need to save the component pieces of the Triangulation instead of the object.
+
+2. May also need to write a custom pickler.
 
 
