@@ -42,3 +42,7 @@ Receiving message about not able to Marshal.
     marshal.dump(obj, output)
 ValueError: unmarshallable object`
 
+
+# Try using Dill
+
+https://github.com/uqfoundation/dill
