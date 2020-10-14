@@ -20,7 +20,12 @@ Python has a built in module that can save objects to file.  We will utilize thi
    2. Save only the Mesh objects?  The BFF flattening takes the longest amount of time.  If we save this information and reload that, it rest of the processing should take minimal time.  Also, we are also still modifying the algorithm in experimentation.  This would allow maximum flexibility.
       - Going to implement approach #2.  It provides the most flexibility.  Aside from BFF flattening, the rest of the algorithm runs relatively quickly.
 
+## Results
 
+Attempting to pickle the meshObj and flattenedMesh failed.  The error indicates we cannot pickle the Triangulation object.  
 
+`TypeError: cannot pickle 'matplotlib._tri.Triangulation' object`
+
+Need to determine which part of the meshObj has the Triangulation object.
 
 
