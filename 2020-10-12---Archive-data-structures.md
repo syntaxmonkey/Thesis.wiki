@@ -34,4 +34,11 @@ Attempting to pickle the meshObj and flattenedMesh failed.  The error indicates 
 
 Potentially use the Marshal module: https://www.oreilly.com/library/view/python-cookbook/0596001673/ch08s02.html
 
+## Results
+
+Receiving message about not able to Marshal.
+
+`  File "/Users/hengsun/Documents/Thesis/PycharmProjects/geodesic/Bridson_Common.py", line 198, in save_object
+    marshal.dump(obj, output)
+ValueError: unmarshallable object`
 
