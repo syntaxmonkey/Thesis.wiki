@@ -30,4 +30,8 @@ Attempting to pickle the meshObj and flattenedMesh failed.  The error indicates 
 
 2. May also need to write a custom pickler.
 
+# Python Marshal module
+
+Potentially use the Marshal module: https://www.oreilly.com/library/view/python-cookbook/0596001673/ch08s02.html
+
 
