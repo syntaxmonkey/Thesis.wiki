@@ -68,5 +68,6 @@ Successful.  We were able to pickle the Triangulation and reload the object for 
 The call stack have several layers.  It turns out the problem is caused by a couple references in Bridson_Delaunay.generateDelaunay.  Attempting to reference the edges and neighbors seem to cause problems in the Triangulation data structure.  If we comment out these two statements, the Triangulation saves fine at the end of Bridson_Delaunay.generateDelaunay().
 
 `# Bridson_Common.logDebug(__name__, "Edges:", triangulation.edges) # For some reason, this call makes the pickle fail.`
+
 `# Bridson_Common.logDebug(__name__, "Neighbors:", triangulation.neighbors)  # For some reason, this call makes pickle fail.`
 
