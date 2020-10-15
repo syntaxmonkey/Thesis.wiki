@@ -82,4 +82,6 @@ Creating the trifinder causes a problem for pickler.  Commenting out the followi
 
 ### Bridson_MeshObj.generateDualGraph
 
-This method makes reference to `triangulation.edges` and `triangulation.neighbors`.  Comment out for now.
+This method makes reference to `triangulation.edges` and `triangulation.neighbors`.  Commenting out this method allows pickling to work.
+
+
