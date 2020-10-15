@@ -75,4 +75,6 @@ It turns out the problem is caused by a couple references in Bridson_Delaunay.ge
 `# Bridson_Common.logDebug(__name__, "Neighbors:", triangulation.neighbors)  # For some reason, this call makes pickle fail.`
 
 ### Bridson_MeshObj.GenMeshFromMask
+Creating the trifinder causes a problem for pickler.
 
+`# self.trifinder = self.triangulation.get_trifinder()`
