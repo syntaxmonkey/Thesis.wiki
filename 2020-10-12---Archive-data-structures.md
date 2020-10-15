@@ -80,3 +80,6 @@ Creating the trifinder causes a problem for pickler.  Commenting out the followi
 `# self.trifinder = self.triangulation.get_trifinder()`
 
 
+### Bridson_MeshObj.generateDualGraph
+
+
