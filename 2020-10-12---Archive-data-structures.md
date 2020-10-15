@@ -47,6 +47,26 @@ ValueError: unmarshallable object`
 
 https://github.com/uqfoundation/dill
 
-Testing saving a Triangulation and reloading seems to work.  Dill extends Pickle, so it is a drop in solution.  Will not test integrate in our code.
+Testing saving a Triangulation and reloading seems to work.  Dill extends Pickle, so it is a drop in solution.  Will now test integrate in our code.
 
+## Result 
+Still failed to save.  The problem appears to be still related to `matplotlib._tri.Triangulation`.
+
+
+# Try to narrow down the problem
+
+## Test pickling Triangulation
+
+We need to validate that saving a Triangulation object is possible.  Create a simple Triangulation and save.
+
+### Result 
+
+Successful.  We were able to pickle the Triangulation and reload the object for display.
+
+## Does something happen to the Triangulation object in our code?
+
+The call stack have several layers.  It turns out the problem is caused by a couple references in Bridson_Delaunay.generateDelaunay.  Attempting to reference the edges and neighbors seem to cause problems in the Triangulation data structure.  If we comment out these two statements, the Triangulation saves fine at the end of Bridson_Delaunay.generateDelaunay().
+
+`	# Bridson_Common.logDebug(__name__, "Edges:", triangulation.edges) # For some reason, this call makes the pickle fail.
+	# Bridson_Common.logDebug(__name__, "Neighbors:", triangulation.neighbors)  # For some reason, this call makes pickle fail.`
 
