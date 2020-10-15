@@ -85,3 +85,12 @@ Creating the trifinder causes a problem for pickler.  Commenting out the followi
 This method makes reference to `triangulation.edges` and `triangulation.neighbors`.  Commenting out this method allows pickling to work.
 
 
+## Can we copy the meshObj and flatMeshObj?
+
+Python has copy module which can perform a deepcopy.  Utilizing the deepcopy does indeed allow us to create a copy of the meshObj and flatMeshObj before calling the get_trifinder and generateDualGraph methods.
+
+This is a good strategy for saving the version of the mesh objects for pickling.
+
+We will need to introduce a deferredInitialization to call get_trifinder and generateDualGraph.
+
+
