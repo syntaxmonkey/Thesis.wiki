@@ -46,3 +46,7 @@ ValueError: unmarshallable object`
 # Try using Dill
 
 https://github.com/uqfoundation/dill
+
+Testing saving a Triangulation and reloading seems to work.  Dill extends Pickle, so it is a drop in solution.  Will not test integrate in our code.
+
+
