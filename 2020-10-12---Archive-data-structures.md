@@ -122,10 +122,11 @@ According to #1, we can utilize map function instead of explicit loops.  We can 
 
 ## 1. Numba
 
-Numba has automatically parallel looping.  This can be very useful for processing multiple regions simultaneously.
+Implement jit_module as much as we can.
 
 ### Result
 
 First attempts at using @njit and @jit have issues.  It complains that it does not recognize many of the object types.  May need to refactor some of the code so that the compiler works properly.
 
+We were able to implement jit_module for several of the classes.  It further dropped the batch execution time from 45 minutes to 30 minutes.
 
