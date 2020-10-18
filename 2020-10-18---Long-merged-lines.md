@@ -4,6 +4,6 @@ We will attempt to merge the lines such that they are continuous across multiple
 
 # Reduce the number of regions
 
-Before attempting to create multi-region continuous lines, we will attempt to etch the images with reduced number of regions: 40 and 80.
+Before attempting to create multi-region continuous lines, we will attempt to etch the images with reduced number of regions: 50 and 100.
 
 
