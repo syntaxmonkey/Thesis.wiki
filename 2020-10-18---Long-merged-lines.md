@@ -2,4 +2,8 @@ In the current implementation, the lines span a single region.  We make attempts
 
 We will attempt to merge the lines such that they are continuous across multiple regions.  Also, instead of simply connecting the lines between different regions, we will attempt to redraw the lines through each region.
 
+# Reduce the number of regions
+
+Before attempting to create multi-region continuous lines, we will attempt to etch the images with reduced number of regions: 30, 50, and 80.
+
 
