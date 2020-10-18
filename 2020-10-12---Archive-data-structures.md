@@ -102,7 +102,7 @@ When we reload the the meshObj and flatMeshObj, we have to call the genTrifinder
 
 # Speeding up the code
 
-The results of the pickling the mesh Objects is reasonable.  Execution times were reduced by 50%.  However, the code is rather complex.  We have many loops and data structures through out the code.  There are methods for optimizing execution speed.
+The results of the pickling the mesh Objects is reasonable.  Execution times were reduced from 80 minutes to 45, 54% of the original execution time.  However, the code is rather complex.  We have many loops and data structures through out the code.  There are methods for optimizing execution speed.
 
 1. https://wiki.python.org/moin/PythonSpeed/PerformanceTips
 2. https://www.monitis.com/blog/7-ways-to-improve-your-python-performance/
