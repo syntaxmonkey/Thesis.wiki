@@ -93,4 +93,10 @@ This is a good strategy for saving the version of the mesh objects for pickling.
 
 We will need to introduce a deferredInitialization to call get_trifinder and generateDualGraph.
 
+## Result
+
+Yes, we can save the meshObj and flatMeshObj before we call the genTrifinder and genDualGraph.
+
+When we reload the the meshObj and flatMeshObj, we have to call the genTrifinder and genDualGraph.
+
 
