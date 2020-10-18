@@ -109,7 +109,20 @@ The results of the pickling the mesh Objects is reasonable.  Execution times wer
 
 We will try low hanging fruit first.
 
+## Profile code
+We can profile the code by using OOB module, or potentially cProfile.  The profiling will provide us a baseline of execution speed.
+
+`import profile
+profile.run('main')`
+
+
+## Utilizing maps instead of loops
+According to #1, we can utilize map function instead of explicit loops.  We can potentially map several of our existing methods
+
+
 ## 1. Numba
+
+Numba has automatically parallel looping.  This can be very useful for processing multiple regions simultaneously.
 
 
 
