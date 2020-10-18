@@ -124,5 +124,8 @@ According to #1, we can utilize map function instead of explicit loops.  We can 
 
 Numba has automatically parallel looping.  This can be very useful for processing multiple regions simultaneously.
 
+### Result
+
+First attempts at using @njit and @jit have issues.  It complains that it does not recognize many of the object types.  May need to refactor some of the code so that the compiler works properly.
 
 
