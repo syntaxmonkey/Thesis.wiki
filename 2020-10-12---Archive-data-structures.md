@@ -100,3 +100,16 @@ Yes, we can save the meshObj and flatMeshObj before we call the genTrifinder and
 When we reload the the meshObj and flatMeshObj, we have to call the genTrifinder and genDualGraph.
 
 
+# Speeding up the code
+
+The results of the pickling the mesh Objects is reasonable.  Execution times were reduced by 50%.  However, the code is rather complex.  We have many loops and data structures through out the code.  There are methods for optimizing execution speed.
+
+1. https://wiki.python.org/moin/PythonSpeed/PerformanceTips
+2. https://www.monitis.com/blog/7-ways-to-improve-your-python-performance/
+
+We will try low hanging fruit first.
+
+## 1. Numba
+
+
+
