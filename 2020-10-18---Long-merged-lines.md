@@ -10,12 +10,12 @@ Before attempting to create multi-region continuous lines, we will attempt to et
 
 Although the regions are larger and hence the lines are longer, the resulting images lose some features in the image.
 
-![image](https://user-images.githubusercontent.com/18120151/96389622-83d11000-117e-11eb-8d51-a3511f37ccde.png)
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/96389622-83d11000-117e-11eb-8d51-a3511f37ccde.png">
 
-![image](https://user-images.githubusercontent.com/18120151/96389676-e9bd9780-117e-11eb-8314-60b647e70023.png)
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/96389676-e9bd9780-117e-11eb-8314-60b647e70023.png">
 
-![image](https://user-images.githubusercontent.com/18120151/96389693-f7731d00-117e-11eb-9b91-2ecc01c3da42.png)
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/96389693-f7731d00-117e-11eb-9b91-2ecc01c3da42.png">
 
-![image](https://user-images.githubusercontent.com/18120151/96389761-399c5e80-117f-11eb-9d48-375b63339ca0.png)
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/96389761-399c5e80-117f-11eb-9d48-375b63339ca0.png">
 
-![image](https://user-images.githubusercontent.com/18120151/96389772-4620b700-117f-11eb-8872-9e3dff96a266.png)
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/96389772-4620b700-117f-11eb-8872-9e3dff96a266.png">
