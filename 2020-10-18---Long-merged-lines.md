@@ -33,5 +33,7 @@ Currently we pair the end points that are closest together along an edge.  We av
 ## Desired approach
 
 To make the lines appear continuous across several regions, we will make the following modifications to the process.
-1. 
+1. The first option is to merge the closest point pairs.  This has the consequence of leaving some lines dangling.
+2. The second option is to merge all closest point pairs.  This has the consequence of leaving no dangling lines.
+
 
