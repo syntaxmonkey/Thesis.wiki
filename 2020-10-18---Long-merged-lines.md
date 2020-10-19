@@ -19,3 +19,9 @@ Although the regions are larger and hence the lines are longer, the resulting im
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/96389761-399c5e80-117f-11eb-9d48-375b63339ca0.png">
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/18120151/96389772-4620b700-117f-11eb-8872-9e3dff96a266.png">
+
+
+
+# Extra long lines
+
+We want to merge lines such that they appear continuous across multiple regions.
