@@ -25,3 +25,13 @@ Although the regions are larger and hence the lines are longer, the resulting im
 # Extra long lines
 
 We want to merge lines such that they appear continuous across multiple regions.
+
+## Current approach
+
+Currently we pair the end points that are closest together along an edge.  We average the end points and then set the end points to the average location.
+
+## Desired approach
+
+To make the lines appear continuous across several regions, we will make the following modifications to the process.
+1. 
+
