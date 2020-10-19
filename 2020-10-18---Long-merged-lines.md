@@ -36,4 +36,8 @@ To make the lines appear continuous across several regions, we will make the fol
 1. The first option is to merge the closest point pairs.  This has the consequence of leaving some lines dangling.
 2. The second option is to merge all closest point pairs.  This has the consequence of leaving no dangling lines.
 
+## Bridson_Common.findClosestIndex()
+
+This is the current method that finds the two closest end points.
+
 
