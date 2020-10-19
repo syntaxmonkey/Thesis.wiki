@@ -10,4 +10,4 @@ Before attempting to create multi-region continuous lines, we will attempt to et
 
 Although the regions are larger and hence the lines are longer, the resulting images lose some features in the image.
 
-
+![image](https://user-images.githubusercontent.com/18120151/96389622-83d11000-117e-11eb-8d51-a3511f37ccde.png)
