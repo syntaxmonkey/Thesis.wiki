@@ -40,4 +40,11 @@ To make the lines appear continuous across several regions, we will make the fol
 
 This is the current method that finds the two closest end points.
 
+## Let's pair all endpoints
+
+Write a method to pair all endpoints.
+
+
+
+
 
