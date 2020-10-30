@@ -53,3 +53,5 @@ Original s2: [array([ 60.30354426, -39.68678943]), array([ 60.30354426, -39.6867
 # Case: Count 2
 
 Using the data from Count 2 we can reproduce the error case.
+
+Verified the data does have several pairs that have the same distance apart.
