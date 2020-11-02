@@ -77,5 +77,35 @@ In case #2, the first endpoint is paired while the second endpoint is not paired
 In case #3, the first endpoint is not paired while the second endpoint is paired.  In this case, the second endpoint already belongs to a cluster.  We need to check the cluster and count the number of points from the first region and the number of points from the second region.  If there is only one point from the second region, we will allow the pairing to occur.  If there are already multiple points from the second region in the cluster, we will disallow the pairing.
 
 
+## Results from fix. 
+
+Count 0
+<img width="569" alt="image" src="https://user-images.githubusercontent.com/18120151/97832011-b52dfd80-1c9f-11eb-92cb-e6871269ae4a.png">
+
+Count 1
+<img width="562" alt="image" src="https://user-images.githubusercontent.com/18120151/97832018-bc550b80-1c9f-11eb-86c3-32b962c9402a.png">
+
+Count 2
+<img width="573" alt="image" src="https://user-images.githubusercontent.com/18120151/97834714-7ea7b100-1ca6-11eb-8761-2b03cd435daf.png">
+
+Count 3
+<img width="568" alt="image" src="https://user-images.githubusercontent.com/18120151/97834941-02fa3400-1ca7-11eb-95d0-247e08f1108e.png">
+
+Count 4
+<img width="575" alt="image" src="https://user-images.githubusercontent.com/18120151/97834960-0c839c00-1ca7-11eb-8f72-57bf1fa502a7.png">
 
 
+Count 5
+<img width="588" alt="image" src="https://user-images.githubusercontent.com/18120151/97834978-1907f480-1ca7-11eb-9563-b569fbdaaaba.png">
+
+Count 6
+<img width="577" alt="image" src="https://user-images.githubusercontent.com/18120151/97834990-202f0280-1ca7-11eb-9ab5-ccef323ec539.png">
+
+Count 7
+<img width="577" alt="image" src="https://user-images.githubusercontent.com/18120151/97835004-27eea700-1ca7-11eb-959f-51ee3dca7575.png">
+
+Count 8
+<img width="577" alt="image" src="https://user-images.githubusercontent.com/18120151/97835015-2f15b500-1ca7-11eb-87da-e82f1f61f970.png">
+
+Count 9
+<img width="560" alt="image" src="https://user-images.githubusercontent.com/18120151/97835032-376df000-1ca7-11eb-9044-dc5c1b8ca572.png">
