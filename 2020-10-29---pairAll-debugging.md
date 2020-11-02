@@ -58,9 +58,14 @@ Verified the data does have several pairs that have the same distance apart.
 
 # Fixed cross cluster problem
 
+The pairing algorithm attempts to pair points from two different regions.  For the current discussion we will call them first region and second region.  The points that belong to each region will be referred to as first endpoint and second endpoint, respectively.
 
+The valid pairing combinations are:
+1. One point from the first region and one point from the second region.
+2. One point from the first region and multiple points from the second region.
+3. Multiple points from the first region and one point from the second region.
 
-The problem originates from the pairing algorithm.  The pairing algorithm checks the state of the potential end points.  The endpoints can have one of three states:
+The pairing problem originates from the pairing algorithm.  The algorithm did check to see if a point belonged to a cluster, but did not check to see if the cluster contained a specific combination of points.  The fix modifies the algorithm to check the state of the potential end points.  The endpoints can have one of three states:
 1. Neither endpoint is paired.
 2. First endpoint is paired while second endpoint is not paired.
 3. First endpoint is not paired while second endpoint is paired.
