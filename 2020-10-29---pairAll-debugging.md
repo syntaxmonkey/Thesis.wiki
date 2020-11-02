@@ -79,6 +79,8 @@ In case #3, the first endpoint is not paired while the second endpoint is paired
 
 ## Results from fix. 
 
+Notice that we no longer encounter cross cluster pairings.
+
 Count 0
 <img width="569" alt="image" src="https://user-images.githubusercontent.com/18120151/97832011-b52dfd80-1c9f-11eb-92cb-e6871269ae4a.png">
 
