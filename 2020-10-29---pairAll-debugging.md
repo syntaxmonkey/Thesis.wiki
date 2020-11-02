@@ -55,3 +55,22 @@ Original s2: [array([ 60.30354426, -39.68678943]), array([ 60.30354426, -39.6867
 Using the data from Count 2 we can reproduce the error case.
 
 Verified the data does have several pairs that have the same distance apart.
+
+# Fixed cross cluster problem
+
+
+
+The problem originates from the pairing algorithm.  The pairing algorithm checks the state of the potential end points.  The endpoints can have one of three states:
+1. Neither endpoint is paired.
+2. First endpoint is paired while second endpoint is not paired.
+3. First endpoint is not paired while second endpoint is paired.
+
+When neither endpoint is paired, the two points can be paired without further checks.
+
+In case #2, the first endpoint is paired while the second endpoint is not paired. In this case, the first endpoint already belongs to a cluster.  We need to check the cluster and count the number of points from the first region and the number of points from the second region.  If there is only one point from the first region, we will allow the pairing to occur.  If there are already multiple points from the first region in the cluster, we will disallow the pairing.  
+
+In case #3, the first endpoint is not paired while the second endpoint is paired.  In this case, the second endpoint already belongs to a cluster.  We need to check the cluster and count the number of points from the first region and the number of points from the second region.  If there is only one point from the second region, we will allow the pairing to occur.  If there are already multiple points from the second region in the cluster, we will disallow the pairing.
+
+
+
+
