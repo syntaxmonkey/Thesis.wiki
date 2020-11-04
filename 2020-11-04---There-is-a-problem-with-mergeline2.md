@@ -8,6 +8,5 @@ TestSquare.jpg
 
 Basic etching without merging.
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/98074049-9e221380-1e37-11eb-9d1f-fa776ceec505.png">
-
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/98074089-af6b2000-1e37-11eb-91f0-7f078ac9b821.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/98075476-74b6b700-1e3a-11eb-82ac-77453044bc87.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/18120151/98075488-7aac9800-1e3a-11eb-864b-2947dcdc2533.png">
