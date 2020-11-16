@@ -1,5 +1,6 @@
 Illustrating smooth surfaces Aaron Hertzmann Denis Zorin: https://mrl.cs.nyu.edu/publications/illustrating-smooth/hertzmann-zorin.pdf
 
+Digital Facial Engraving by Ostromoukhov: https://infoscience.epfl.ch/record/99841/files/dfe.pdf
 
 Apparent Ridges for Line Drawing by Tilke Judd: https://dspace.mit.edu/bitstream/handle/1721.1/38669/163886229-MIT.pdf?sequence=2
 
