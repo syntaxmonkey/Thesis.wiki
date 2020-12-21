@@ -29,3 +29,4 @@ Mesh Parameterization: Theory and Practice by Hormann: https://hal.inria.fr/file
 Additional reading
 Inglis and Kaplan 
 two papers one conference, one journal with an extra author
+https://src.acm.org/binaries/content/assets/src/2011/tiffanyinglis.pdf
