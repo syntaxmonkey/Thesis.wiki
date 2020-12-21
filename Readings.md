@@ -24,3 +24,8 @@ WYSIWYG NPR: Drawing Strokes Directly on 3D Models by Kalnins: http://citeseerx.
 
 Mesh Parameterization: Theory and Practice by Hormann: https://hal.inria.fr/file/index/docid/186795/filename/param-course.pdf
 
+
+
+Additional reading
+Inglis and Kaplan 
+two papers one conference, one journal with an extra author
